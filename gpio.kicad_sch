@@ -5523,7 +5523,7 @@
 		(pin "VDDIO"
 			(uuid "9bd2bfaf-d818-4bf0-b9a8-08ee85ab7c73")
 		)
-		(pin "GND"
+		(pin "VSS"
 			(uuid "6ffb9b3c-7429-4c54-952c-d395e16e8c9e")
 		)
 		(pin "51"
