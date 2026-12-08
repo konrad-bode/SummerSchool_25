@@ -742,7 +742,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Custom_Library:AP7361C-33Y5-13"
+		(symbol "Custom_Library:AP7361C-Y5-13"
 			(pin_names
 				(offset 0.254)
 			)
@@ -795,7 +795,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1 A low-dropout regulator, adjustable output, SOT-89-5 (Diodes AP7361C-Y5)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -816,7 +816,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "AP7361C-33Y5-13"
+			(property "ki_keywords" "AP7361C-Y5-13 LDO adjustable"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -838,7 +838,7 @@
 					)
 				)
 			)
-			(symbol "AP7361C-33Y5-13_0_1"
+			(symbol "AP7361C-Y5-13_0_1"
 				(polyline
 					(pts
 						(xy 13.97 2.54) (xy 13.97 -10.16)
@@ -905,7 +905,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at 22.86 -17.78 90)
 					(length 7.62)
 					(name "GND"
@@ -923,7 +923,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 40.64 -5.08 180)
 					(length 7.62)
 					(name "ADJ/NC"
@@ -960,7 +960,7 @@
 					)
 				)
 			)
-			(symbol "AP7361C-33Y5-13_1_1"
+			(symbol "AP7361C-Y5-13_1_1"
 				(pin power_out line
 					(at 40.64 -2.54 180)
 					(length 7.62)
@@ -10448,7 +10448,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 31.75) (xy 107.95 31.75)
+			(xy 96.52 31.75) (xy 101.6 31.75)
 		)
 		(stroke
 			(width 0)
@@ -14736,7 +14736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom_Library:AP7361C-33Y5-13")
+		(lib_id "Custom_Library:AP7361C-Y5-13")
 		(at 179.07 138.43 0)
 		(unit 1)
 		(body_style 1)
@@ -24805,6 +24805,109 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 101.6 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f0b70d4-becb-4657-babc-560bf811c3ff")
+	)
+	(wire
+		(pts
+			(xy 101.6 31.75) (xy 107.95 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f2e3f96-a599-4de8-8e9a-982803fcfce2")
+	)
+	(wire
+		(pts
+			(xy 101.6 31.75) (xy 101.6 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f22efc-b8dc-4095-903c-737c9e6ea2ed")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 34.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd767845-d1bc-461c-923d-f455bdbcfaaa")
+		(property "Reference" "#FLG07"
+			(at 101.6 36.195 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 101.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ae056a5-2198-4f8a-9bed-a281eb3260bf")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)

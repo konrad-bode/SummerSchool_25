@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "AP7361C-33Y5-13"
+	(symbol "AP7361C-Y5-13"
 		(pin_names
 			(offset 0.254)
 		)
@@ -11,8 +11,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 20.32 10.16 0)
+		(property "Reference" "U5"
+			(at 23.495 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21,8 +21,8 @@
 				)
 			)
 		)
-		(property "Value" "AP7361C-33Y5-13"
-			(at 20.32 7.62 0)
+		(property "Value" "AP7361C-Y5-13"
+			(at 23.495 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT89-5_DIO"
+		(property "Footprint" "footprints:SOT89-5_DIO"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "AP7361C-33Y5-13"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7361C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55,7 +55,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 A low-dropout regulator, adjustable output, SOT-89-5 (Diodes AP7361C-Y5)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76,7 +76,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "AP7361C-33Y5-13"
+		(property "ki_keywords" "AP7361C-Y5-13 LDO adjustable"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98,10 +98,10 @@
 				)
 			)
 		)
-		(symbol "AP7361C-33Y5-13_0_1"
+		(symbol "AP7361C-Y5-13_0_1"
 			(polyline
 				(pts
-					(xy 7.62 5.08) (xy 7.62 -10.16)
+					(xy 13.97 2.54) (xy 13.97 -10.16)
 				)
 				(stroke
 					(width 0.127)
@@ -113,7 +113,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -10.16) (xy 33.02 -10.16)
+					(xy 13.97 -10.16) (xy 33.02 -10.16)
 				)
 				(stroke
 					(width 0.127)
@@ -125,7 +125,7 @@
 			)
 			(polyline
 				(pts
-					(xy 33.02 5.08) (xy 7.62 5.08)
+					(xy 33.02 2.54) (xy 13.97 2.54)
 				)
 				(stroke
 					(width 0.127)
@@ -137,7 +137,7 @@
 			)
 			(polyline
 				(pts
-					(xy 33.02 -10.16) (xy 33.02 5.08)
+					(xy 33.02 -10.16) (xy 33.02 2.54)
 				)
 				(stroke
 					(width 0.127)
@@ -148,7 +148,7 @@
 				)
 			)
 			(pin input line
-				(at 0 0 0)
+				(at 6.35 -5.08 0)
 				(length 7.62)
 				(name "EN"
 					(effects
@@ -165,8 +165,8 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 0 -2.54 0)
+			(pin power_in line
+				(at 22.86 -17.78 90)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -183,8 +183,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 0 -5.08 0)
+			(pin input line
+				(at 40.64 -5.08 180)
 				(length 7.62)
 				(name "ADJ/NC"
 					(effects
@@ -202,7 +202,7 @@
 				)
 			)
 			(pin power_in line
-				(at 40.64 -5.08 180)
+				(at 6.35 -2.54 0)
 				(length 7.62)
 				(name "IN"
 					(effects
@@ -220,7 +220,7 @@
 				)
 			)
 		)
-		(symbol "AP7361C-33Y5-13_1_1"
+		(symbol "AP7361C-Y5-13_1_1"
 			(pin power_out line
 				(at 40.64 -2.54 180)
 				(length 7.62)
