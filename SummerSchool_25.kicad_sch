@@ -7911,6 +7911,16 @@
 		)
 		(uuid "fa1fcff9-622a-4064-bb82-4f118078829a")
 	)
+	(text "RP2350 Reset"
+		(exclude_from_sim no)
+		(at 181.61 46.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "1d1d79dc-83fa-40dc-8ce1-e404c58aef14")
+	)
 	(text "Connectivity"
 		(exclude_from_sim no)
 		(at 73.66 71.12 0)
@@ -8463,10 +8473,6 @@
 		(uuid "36740182-6e5c-4c33-bdeb-62d0836abeec")
 	)
 	(no_connect
-		(at 198.12 48.26)
-		(uuid "515de8b8-0ead-488f-b40e-2c272e3c7f84")
-	)
-	(no_connect
 		(at 248.92 101.6)
 		(uuid "51f31c51-9673-4883-b946-a3a0b21cdc78")
 	)
@@ -8775,6 +8781,16 @@
 			(type default)
 		)
 		(uuid "23394ed8-1acd-4179-922d-a549a261fb46")
+	)
+	(wire
+		(pts
+			(xy 181.61 49.53) (xy 181.61 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2533c023-3fc3-4bea-b816-1c4aa171ba4d")
 	)
 	(wire
 		(pts
@@ -9525,6 +9541,16 @@
 			(type default)
 		)
 		(uuid "7cbcdd92-43c1-4bd6-804d-17b5e9c436c9")
+	)
+	(wire
+		(pts
+			(xy 181.61 48.26) (xy 198.12 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d3c57fa-c70f-4e9a-a2a3-738ab1af774f")
 	)
 	(wire
 		(pts
@@ -10478,6 +10504,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 59.69) (xy 181.61 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f224d8b0-1246-4811-83f9-940e0d06c4ee")
+	)
+	(wire
+		(pts
 			(xy 190.5 19.05) (xy 195.58 19.05)
 		)
 		(stroke
@@ -10605,6 +10641,16 @@
 			(type default)
 		)
 		(uuid "fd46d080-46c1-4353-ba10-a0abab93eb27")
+	)
+	(label "RUN"
+		(at 187.96 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "042b2c88-b4cc-484b-afca-802710b5b86b")
 	)
 	(label "FPGA_CS_EN"
 		(at 262.89 43.18 0)
@@ -11997,6 +12043,109 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 181.61 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "052e0148-b7a6-4a72-9aea-e6c18ab9fbb1")
+		(property "Reference" "SW3"
+			(at 177.546 52.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 184.15 50.546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
+			(at 176.53 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 181.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 181.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EVQ-P2H02B"
+			(at 181.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2bd9db0d-69b6-4fc0-b831-7c4a30f4377a")
+		)
+		(pin "2"
+			(uuid "35d9b4a5-bad8-441a-ac15-fafc8bfc7af9")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -20140,7 +20289,7 @@
 		(pin "VDDIO"
 			(uuid "9bd2bfaf-d818-4bf0-b9a8-08ee85ab7c72")
 		)
-		(pin "GND"
+		(pin "VSS"
 			(uuid "6ffb9b3c-7429-4c54-952c-d395e16e8c9d")
 		)
 		(pin "51"
@@ -20959,6 +21108,84 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 181.61 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6e1be98-ae4d-4be7-8609-d87a87629862")
+		(property "Reference" "#PWR092"
+			(at 181.61 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 181.61 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 181.61 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "112cb438-f5e9-4511-82d1-031549b8a8a3")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
