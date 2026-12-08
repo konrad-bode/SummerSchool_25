@@ -9365,6 +9365,17 @@
 		)
 		(uuid "59a9fa09-cbe5-446c-b014-4b98231c2703")
 	)
+	(text "SW1 = BOOTSEL\nhold while plugging in\nUSB for RP2350 USB boot"
+		(exclude_from_sim no)
+		(at 13.97 113.03 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "68694035-3a04-4e15-b27a-248af2aacca5")
+	)
 	(text "RESET"
 		(exclude_from_sim no)
 		(at 67.31 110.49 0)
@@ -9408,6 +9419,17 @@
 		)
 		(uuid "a0bd64df-e797-4cd5-aacd-578bf83fc566")
 	)
+	(text "ASIC in reset by default (R4)\nGPIO5 high = run, low = reset\nSW2 = manual reset"
+		(exclude_from_sim no)
+		(at 38.1 113.03 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "aa7d4df4-79b1-4c6f-89f5-3b249652e654")
+	)
 	(text "FPGA CORE ldo\n"
 		(exclude_from_sim no)
 		(at 184.15 125.73 0)
@@ -9440,28 +9462,6 @@
 		)
 		(uuid "fb01596c-214d-4622-8c4e-7d95f8433b6f")
 	)
-	(text "ASIC in reset by default (R4)\nGPIO5 high = run, low = reset\nSW2 = manual reset"
-		(exclude_from_sim no)
-		(at 38.1 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "aa7d4df4-79b1-4c6f-89f5-3b249652e654")
-	)
-	(text "SW1 = BOOTSEL\nhold while plugging in\nUSB for RP2350 USB boot"
-		(exclude_from_sim no)
-		(at 13.97 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "68694035-3a04-4e15-b27a-248af2aacca5")
-	)
 	(text "LDO"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
@@ -9475,8 +9475,8 @@
 	)
 	(text_box "GPIO15 -> -\nGPIO16 -> SPI0 RX\nGPIO17 -> SPI0 CSn\nGPIO18 -> SPI0 SCK\nGPIO19 -> SPI0 TX\nGPIO20 -> SPI0 RX\nGPIO21 -> SPI0 CSn\nGPIO22 -> SPI0 SCK"
 		(exclude_from_sim no)
-		(at 257.81 69.85 0)
-		(size 26.67 20.32)
+		(at 257.81 70.2741 0)
+		(size 25.4 19.8959)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -9771,7 +9771,7 @@
 		(uuid "ac978f6d-9ccc-467d-9c38-4e3a6869c887")
 	)
 	(junction
-		(at 55.88 128.27)
+		(at 55.88 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc2b19da-8460-4b12-9213-5e2f9d0cddbe")
@@ -9813,7 +9813,7 @@
 		(uuid "c815b876-e767-491a-a789-b0380cfc79c1")
 	)
 	(junction
-		(at 48.26 128.27)
+		(at 48.26 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce6437c1-2ab8-4726-bc3a-0df70da83c75")
@@ -10010,6 +10010,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 43.18) (xy 248.92 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1094b925-0e9d-4a10-a3f5-10a922e29cca")
+	)
+	(wire
+		(pts
 			(xy 238.76 21.59) (xy 240.03 21.59)
 		)
 		(stroke
@@ -10040,7 +10050,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 128.27) (xy 55.88 128.27)
+			(xy 48.26 135.89) (xy 55.88 135.89)
 		)
 		(stroke
 			(width 0)
@@ -10170,7 +10180,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 128.27) (xy 39.37 129.54)
+			(xy 39.37 135.89) (xy 39.37 137.16)
 		)
 		(stroke
 			(width 0)
@@ -10270,7 +10280,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 128.27) (xy 55.88 129.54)
+			(xy 55.88 135.89) (xy 55.88 137.16)
 		)
 		(stroke
 			(width 0)
@@ -10287,6 +10297,16 @@
 			(type default)
 		)
 		(uuid "2df91594-4f9a-4a4d-b482-28de527f4cc0")
+	)
+	(wire
+		(pts
+			(xy 262.89 45.72) (xy 248.92 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30577304-2bf5-4446-a461-8f484c1b81a1")
 	)
 	(wire
 		(pts
@@ -10660,7 +10680,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 139.7) (xy 55.88 140.97)
+			(xy 55.88 147.32) (xy 55.88 148.59)
 		)
 		(stroke
 			(width 0)
@@ -10720,7 +10740,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 137.16) (xy 48.26 140.97)
+			(xy 48.26 144.78) (xy 48.26 148.59)
 		)
 		(stroke
 			(width 0)
@@ -10830,7 +10850,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 128.27) (xy 68.58 128.27)
+			(xy 66.04 135.89) (xy 68.58 135.89)
 		)
 		(stroke
 			(width 0)
@@ -11240,6 +11260,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 35.56) (xy 248.92 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a87f51b4-3f8a-4f2f-be82-842944e27ff1")
+	)
+	(wire
+		(pts
 			(xy 129.54 166.37) (xy 114.3 166.37)
 		)
 		(stroke
@@ -11580,7 +11610,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 128.27) (xy 48.26 128.27)
+			(xy 39.37 135.89) (xy 48.26 135.89)
 		)
 		(stroke
 			(width 0)
@@ -11770,7 +11800,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 128.27) (xy 58.42 128.27)
+			(xy 55.88 135.89) (xy 58.42 135.89)
 		)
 		(stroke
 			(width 0)
@@ -11840,7 +11870,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 137.16) (xy 39.37 140.97)
+			(xy 39.37 144.78) (xy 39.37 148.59)
 		)
 		(stroke
 			(width 0)
@@ -11990,7 +12020,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 128.27) (xy 48.26 129.54)
+			(xy 48.26 135.89) (xy 48.26 137.16)
 		)
 		(stroke
 			(width 0)
@@ -12018,28 +12048,8 @@
 		)
 		(uuid "fd46d080-46c1-4353-ba10-a0abab93eb27")
 	)
-	(label "FPGA_MOSI"
-		(at 248.92 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0378844d-af8c-4a34-8bb9-805aac8f07f7")
-	)
-	(label "CONFIG_CONFIGURED"
-		(at 248.92 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0495c26e-79d8-44e5-9bb8-bbf85a89e164")
-	)
 	(label "FPGA_CS_EN"
-		(at 248.92 43.18 0)
+		(at 262.89 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12047,26 +12057,6 @@
 			(justify left bottom)
 		)
 		(uuid "1535ad20-4d92-4de3-aab1-f7936cbdb8ad")
-	)
-	(label "FPGA_SCLK"
-		(at 248.92 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2598e130-a7f4-4b92-81d9-55f50d39270b")
-	)
-	(label "CONFIG_BUSY"
-		(at 248.92 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "28e61734-12e5-4081-be13-95b502141266")
 	)
 	(label "~{FPGA_CS_RPI}"
 		(at 130.81 153.67 0)
@@ -12098,26 +12088,6 @@
 		)
 		(uuid "32643155-d3b6-4d8b-b7d7-cd024a94b36f")
 	)
-	(label "FPGA_MISO"
-		(at 248.92 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3ee276a1-d043-426c-b815-941700dd1b70")
-	)
-	(label "FPGA_MODE"
-		(at 248.92 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "51339671-b460-4962-ab35-882a6147c465")
-	)
 	(label "~{QSPI_SS}"
 		(at 25.4 125.73 0)
 		(effects
@@ -12139,7 +12109,7 @@
 		(uuid "55ae7603-3fd3-4da4-93a8-09a6b3159e57")
 	)
 	(label "~{FPGA_CS_RPI}"
-		(at 248.92 35.56 0)
+		(at 262.89 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12208,36 +12178,6 @@
 		)
 		(uuid "8bff449c-31d2-4a64-a70b-b26bd43363b4")
 	)
-	(label "FPGA_MISO"
-		(at 130.81 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "949b1096-590e-4530-84e8-9047e1edb3b7")
-	)
-	(label "FPGA_CONFIG_SLOT[1]"
-		(at 248.92 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "96fa700e-9cbd-47a3-b170-8e7c5435ad2e")
-	)
-	(label "FPGA_CONFIG_SLOT[0]"
-		(at 248.92 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a4314342-73e7-4f38-aeb4-58fead665d47")
-	)
 	(label "RPI_USB_P"
 		(at 198.12 58.42 180)
 		(effects
@@ -12247,16 +12187,6 @@
 			(justify right bottom)
 		)
 		(uuid "a6ed517f-3bca-48dd-a962-05cdf6d5e9b3")
-	)
-	(label "~{FPGA_RESET}"
-		(at 40.64 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aaac0d58-3a07-48c9-bd15-78c496d80224")
 	)
 	(label "QSPI_SD0"
 		(at 198.12 71.12 180)
@@ -12268,16 +12198,6 @@
 		)
 		(uuid "ad878b1f-0f61-4e8d-a39d-91cae029c144")
 	)
-	(label "FPGA_MOSI"
-		(at 130.81 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b0e5efc9-7bbc-4133-b90e-ef8c324c3d9e")
-	)
 	(label "QSPI_SCLK"
 		(at 57.15 175.26 0)
 		(effects
@@ -12287,16 +12207,6 @@
 			(justify left bottom)
 		)
 		(uuid "b5afefbd-9950-495e-80c6-863726a823f4")
-	)
-	(label "FPGA_CONFIG_SLOT[2]"
-		(at 248.92 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b6fe0497-0390-4c24-8d62-0cef29f9d5c6")
 	)
 	(label "~{QSPI_SS}"
 		(at 57.15 172.72 0)
@@ -12308,16 +12218,6 @@
 		)
 		(uuid "b895de8a-a0af-4d13-9360-0bb0d4cb92c1")
 	)
-	(label "FPGA_SCLK"
-		(at 130.81 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bd76178c-2fd0-431c-ad96-ac8faab2feef")
-	)
 	(label "QSPI_SD1"
 		(at 57.15 180.34 0)
 		(effects
@@ -12328,18 +12228,8 @@
 		)
 		(uuid "c2861359-00b3-4b1c-946a-321996be9878")
 	)
-	(label "FPGA_CONFIG_SLOT[3]"
-		(at 248.92 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d33360df-3ced-450f-883d-e18a2f1a7807")
-	)
 	(label "FPGA_RESET_RP"
-		(at 248.92 45.72 0)
+		(at 262.89 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12358,16 +12248,6 @@
 		)
 		(uuid "da7f206f-63da-4c6a-8294-cfa2eb577e99")
 	)
-	(label "CONFIG_TRIGGER"
-		(at 248.92 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "edf81a1f-5238-4750-9c70-a5972ff3528d")
-	)
 	(label "QSPI_SCLK"
 		(at 198.12 68.58 180)
 		(effects
@@ -12379,7 +12259,7 @@
 		(uuid "eebede35-5b89-478c-97c4-850d11e6e23c")
 	)
 	(label "FPGA_RESET_RP"
-		(at 68.58 128.27 90)
+		(at 68.58 135.89 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12387,26 +12267,6 @@
 			(justify left bottom)
 		)
 		(uuid "f10e9fd0-e0ef-4767-a6ef-febf5597dedb")
-	)
-	(label "~{FPGA_CS}"
-		(at 162.56 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f1ce4441-684f-49e1-9902-058f39c6ac19")
-	)
-	(label "FPGA_CLK"
-		(at 248.92 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f898d102-c25e-4f30-b810-f83e032892ce")
 	)
 	(label "RPI_USB_N"
 		(at 198.12 55.88 180)
@@ -12439,6 +12299,54 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_MOSI"
+		(shape input)
+		(at 248.92 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0378844d-af8c-4a34-8bb9-805aac8f07f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CONFIG_CONFIGURED"
+		(shape input)
+		(at 248.92 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0495c26e-79d8-44e5-9bb8-bbf85a89e164")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12514,6 +12422,78 @@
 			)
 		)
 	)
+	(global_label "FPGA_SCLK"
+		(shape input)
+		(at 248.92 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2598e130-a7f4-4b92-81d9-55f50d39270b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CONFIG_BUSY"
+		(shape input)
+		(at 248.92 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "28e61734-12e5-4081-be13-95b502141266")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_MISO"
+		(shape input)
+		(at 248.92 33.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ee276a1-d043-426c-b815-941700dd1b70")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO5"
 		(shape input)
 		(at 248.92 83.82 0)
@@ -12527,6 +12507,30 @@
 		(uuid "4d180df9-d05d-4597-8a3b-16497924be34")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 257.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_MODE"
+		(shape input)
+		(at 248.92 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51339671-b460-4962-ab35-882a6147c465")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12682,6 +12686,54 @@
 			)
 		)
 	)
+	(global_label "FPGA_MISO"
+		(shape input)
+		(at 130.81 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "949b1096-590e-4530-84e8-9047e1edb3b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_CONFIG_SLOT[1]"
+		(shape input)
+		(at 248.92 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96fa700e-9cbd-47a3-b170-8e7c5435ad2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "FPGA_CONFIG_SLOT[0]"
 		(shape input)
 		(at 144.78 109.22 180)
@@ -12703,6 +12755,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_CONFIG_SLOT[0]"
+		(shape input)
+		(at 248.92 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4314342-73e7-4f38-aeb4-58fead665d47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12730,6 +12806,30 @@
 			)
 		)
 	)
+	(global_label "~{FPGA_RESET}"
+		(shape input)
+		(at 39.37 135.89 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aaac0d58-3a07-48c9-bd15-78c496d80224")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 39.37 121.4749 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "FPGA_CLK"
 		(shape input)
 		(at 144.78 85.09 180)
@@ -12751,6 +12851,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_MOSI"
+		(shape input)
+		(at 130.81 158.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0e5efc9-7bbc-4133-b90e-ef8c324c3d9e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12778,6 +12902,30 @@
 			)
 		)
 	)
+	(global_label "FPGA_CONFIG_SLOT[2]"
+		(shape input)
+		(at 248.92 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6fe0497-0390-4c24-8d62-0cef29f9d5c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO3"
 		(shape input)
 		(at 248.92 78.74 0)
@@ -12791,6 +12939,30 @@
 		(uuid "bb95ac4f-da5c-412a-804d-456ba82196f0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 257.59 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_SCLK"
+		(shape input)
+		(at 130.81 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd76178c-2fd0-431c-ad96-ac8faab2feef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12847,6 +13019,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_CONFIG_SLOT[3]"
+		(shape input)
+		(at 248.92 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d33360df-3ced-450f-883d-e18a2f1a7807")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12959,6 +13155,78 @@
 		(uuid "e30e9a3b-78a0-48bb-aea3-ccc76504284a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 257.59 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CONFIG_TRIGGER"
+		(shape input)
+		(at 248.92 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "edf81a1f-5238-4750-9c70-a5972ff3528d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "~{FPGA_CS}"
+		(shape input)
+		(at 162.56 153.67 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1ce4441-684f-49e1-9902-058f39c6ac19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_CLK"
+		(shape input)
+		(at 248.92 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f898d102-c25e-4f30-b810-f83e032892ce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13823,7 +14091,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 55.88 134.62 90)
+		(at 55.88 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13834,7 +14102,7 @@
 		(fields_autoplaced yes)
 		(uuid "10804c5d-ede9-48ef-b8e4-9cd967291aba")
 		(property "Reference" "SW2"
-			(at 57.15 133.3499 90)
+			(at 57.15 140.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13845,7 +14113,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 57.15 135.8899 90)
+			(at 57.15 143.5099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13856,7 +14124,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
-			(at 50.8 134.62 0)
+			(at 50.8 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13867,7 +14135,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 134.62 0)
+			(at 50.8 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13878,7 +14146,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 55.88 134.62 0)
+			(at 55.88 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13889,7 +14157,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 55.88 134.62 0)
+			(at 55.88 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13900,7 +14168,7 @@
 			)
 		)
 		(property "MPN" "EVQ-P2H02B"
-			(at 55.88 134.62 0)
+			(at 55.88 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17371,7 +17639,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 39.37 133.35 180)
+		(at 39.37 140.97 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17382,7 +17650,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a26b52a-43d3-45b6-b305-214290437f59")
 		(property "Reference" "R4"
-			(at 41.91 132.0799 0)
+			(at 41.91 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17393,7 +17661,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 41.91 134.6199 0)
+			(at 41.91 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17404,7 +17672,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 41.148 133.35 90)
+			(at 41.148 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17415,7 +17683,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 133.35 0)
+			(at 39.37 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17426,7 +17694,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 39.37 133.35 0)
+			(at 39.37 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17437,7 +17705,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 39.37 133.35 0)
+			(at 39.37 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17448,7 +17716,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710KL"
-			(at 39.37 133.35 0)
+			(at 39.37 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20549,7 +20817,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 140.97 0)
+		(at 55.88 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20559,7 +20827,7 @@
 		(dnp no)
 		(uuid "a2b4bc6d-c773-4ee9-abd6-46321c58e799")
 		(property "Reference" "#PWR012"
-			(at 55.88 147.32 0)
+			(at 55.88 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20570,7 +20838,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.944 143.002 0)
+			(at 59.944 150.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20580,7 +20848,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 140.97 0)
+			(at 55.88 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20591,7 +20859,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 140.97 0)
+			(at 55.88 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20602,7 +20870,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 140.97 0)
+			(at 55.88 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21833,7 +22101,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 48.26 133.35 0)
+		(at 48.26 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21843,7 +22111,7 @@
 		(dnp no)
 		(uuid "c2e0ebba-385b-432b-b784-31af9ceef694")
 		(property "Reference" "C4"
-			(at 49.784 131.318 0)
+			(at 49.784 138.938 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21854,7 +22122,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 49.53 136.144 0)
+			(at 49.53 143.764 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21865,7 +22133,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 49.2252 137.16 0)
+			(at 49.2252 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21876,7 +22144,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 133.35 0)
+			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21887,7 +22155,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 48.26 133.35 0)
+			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21898,7 +22166,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 48.26 133.35 0)
+			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21909,7 +22177,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 48.26 133.35 0)
+			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23840,7 +24108,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.26 140.97 0)
+		(at 48.26 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23850,7 +24118,7 @@
 		(dnp no)
 		(uuid "efc57af0-9ff0-44db-975e-1592ff446afb")
 		(property "Reference" "#PWR091"
-			(at 48.26 147.32 0)
+			(at 48.26 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23861,7 +24129,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 51.816 142.748 0)
+			(at 51.816 150.368 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23871,7 +24139,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 140.97 0)
+			(at 48.26 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23882,7 +24150,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 140.97 0)
+			(at 48.26 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23893,7 +24161,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 48.26 140.97 0)
+			(at 48.26 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23917,7 +24185,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 39.37 140.97 0)
+		(at 39.37 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23927,7 +24195,7 @@
 		(dnp no)
 		(uuid "efe4bee3-15f4-4f21-ab4f-5a853e25fcca")
 		(property "Reference" "#PWR011"
-			(at 39.37 147.32 0)
+			(at 39.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23938,7 +24206,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 42.926 142.748 0)
+			(at 42.926 150.368 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23948,7 +24216,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 140.97 0)
+			(at 39.37 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23959,7 +24227,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 140.97 0)
+			(at 39.37 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23970,7 +24238,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 140.97 0)
+			(at 39.37 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24194,7 +24462,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 62.23 128.27 90)
+		(at 62.23 135.89 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24204,7 +24472,7 @@
 		(dnp no)
 		(uuid "f96c1847-e154-4a65-8d58-a30caa8ee07c")
 		(property "Reference" "R7"
-			(at 62.23 126.238 90)
+			(at 62.23 133.858 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24214,7 +24482,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 61.976 130.556 90)
+			(at 61.976 138.176 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24224,7 +24492,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 62.23 130.048 90)
+			(at 62.23 137.668 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24235,7 +24503,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 128.27 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24246,7 +24514,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 62.23 128.27 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24257,7 +24525,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 62.23 128.27 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24268,7 +24536,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-071KL"
-			(at 62.23 128.27 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

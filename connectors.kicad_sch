@@ -6380,7 +6380,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 29.21) (xy 223.52 29.21)
+			(xy 191.77 29.21) (xy 223.52 29.21)
 		)
 		(stroke
 			(width 0)
@@ -6540,7 +6540,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 46.99) (xy 195.58 46.99)
+			(xy 191.77 46.99) (xy 195.58 46.99)
 		)
 		(stroke
 			(width 0)
@@ -6990,7 +6990,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 41.91) (xy 195.58 41.91)
+			(xy 191.77 41.91) (xy 195.58 41.91)
 		)
 		(stroke
 			(width 0)
@@ -7168,36 +7168,6 @@
 		)
 		(uuid "ffbd42cd-d70f-428a-becb-5f2db69e4522")
 	)
-	(label "FPGA_USB_P"
-		(at 190.5 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "04a78209-db91-432d-8b8a-8e1487863ad3")
-	)
-	(label "TDMS_G"
-		(at 193.04 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "07e480e1-fb00-4ea9-b818-8965ae1e8791")
-	)
-	(label "TDMS_B"
-		(at 191.77 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "14319b60-9d2f-4776-acfe-215e2080f6f1")
-	)
 	(label "RPI_USB_CONN_P"
 		(at 116.84 113.03 0)
 		(effects
@@ -7208,56 +7178,6 @@
 		)
 		(uuid "2a3458db-0f16-47fc-a96b-3a137f850b71")
 	)
-	(label "TDMS_R"
-		(at 193.04 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "30b79801-e251-4da1-ac84-a641097d53cd")
-	)
-	(label "ICELAB_ANALOG_PIN0"
-		(at 139.7 21.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3f9cad70-17e8-4942-a7a9-6d6421a187f1")
-	)
-	(label "ICELAB_ANALOG_PIN3"
-		(at 139.7 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "430e32ca-9acc-4e60-be25-33c941067de5")
-	)
-	(label "ETHERNET_P"
-		(at 27.94 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4c5a4600-45a8-452d-979a-0d6363bafb13")
-	)
-	(label "INTERNAL_ANALOG_PIN0"
-		(at 85.09 29.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "50a962c6-d30b-4982-9d30-97f303364897")
-	)
 	(label "FPGA_USB_CONN_P"
 		(at 227.33 46.99 0)
 		(effects
@@ -7267,16 +7187,6 @@
 			(justify left bottom)
 		)
 		(uuid "520ac0c0-d7df-451a-9736-7979f8eae7b1")
-	)
-	(label "TDMS_CLK"
-		(at 191.77 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5bf42806-b8fd-43ca-bb84-225616a5b1ee")
 	)
 	(label "RPI_USB_CONN_N"
 		(at 115.57 107.95 0)
@@ -7308,16 +7218,6 @@
 		)
 		(uuid "79429ea1-be17-4b9e-bd93-f365491bbbcb")
 	)
-	(label "INTERNAL_ANALOG_PIN2"
-		(at 85.09 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7cfa0ae7-09fe-42b0-aab7-693a1a6efb4a")
-	)
 	(label "FPGA_USB_CONN_N"
 		(at 227.33 41.91 0)
 		(effects
@@ -7328,16 +7228,6 @@
 		)
 		(uuid "8d03c8f3-ca21-4308-b9ef-13d5831f4fcb")
 	)
-	(label "FPGA_USB_N"
-		(at 190.5 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9b7773e9-6e72-4c66-8069-9f57b5735682")
-	)
 	(label "TDMS_G_P"
 		(at 241.3 106.68 0)
 		(effects
@@ -7347,16 +7237,6 @@
 			(justify left bottom)
 		)
 		(uuid "9d5b3537-31a8-456b-a40b-61e63cef1519")
-	)
-	(label "ICELAB_ANALOG_PIN2"
-		(at 139.7 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9d5cb9eb-48b0-40e0-a053-cc04d7925fcb")
 	)
 	(label "TDMS_CLK_N"
 		(at 224.79 151.13 0)
@@ -7377,56 +7257,6 @@
 			(justify left bottom)
 		)
 		(uuid "a65f1b58-2622-4595-8457-4a543373d527")
-	)
-	(label "PUDDING_I_IN"
-		(at 34.29 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ad4d0ff3-b4ac-4c65-bb47-6c376979472a")
-	)
-	(label "USB_DP_UP"
-		(at 190.5 29.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bb1590f8-d332-4083-803b-7dda6e5aec68")
-	)
-	(label "ICELAB_ANALOG_PIN1"
-		(at 139.7 36.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c3390a49-d3db-4b8e-babd-e060b9c4cccd")
-	)
-	(label "PUDDING_I_OUT"
-		(at 34.29 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c551d25c-a34b-4c9f-8ab8-138081c174ec")
-	)
-	(label "INTERNAL_ANALOG_PIN1"
-		(at 85.09 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cc5866c0-de40-433b-bd89-a76563b1c957")
 	)
 	(label "TDMS_CLK_P"
 		(at 224.79 146.05 0)
@@ -7457,16 +7287,6 @@
 			(justify right bottom)
 		)
 		(uuid "de90a9e0-5db6-4fd1-b780-8cbeba23b51e")
-	)
-	(label "ETHERNET_N"
-		(at 27.94 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ec2a0f47-1c91-41e5-b58e-2aa66bf53f12")
 	)
 	(label "TDMS_B_P"
 		(at 241.3 111.76 0)
@@ -7526,6 +7346,30 @@
 			)
 		)
 	)
+	(global_label "FPGA_USB_P"
+		(shape input)
+		(at 191.77 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04a78209-db91-432d-8b8a-8e1487863ad3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.77 46.99 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "INTERNAL_ANALOG_PIN1"
 		(shape input)
 		(at 102.87 162.56 180)
@@ -7550,6 +7394,30 @@
 			)
 		)
 	)
+	(global_label "TDMS_G"
+		(shape input)
+		(at 193.04 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "07e480e1-fb00-4ea9-b818-8965ae1e8791")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 106.68 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "ICELAB_ANALOG_PIN0"
 		(shape input)
 		(at 102.87 187.96 180)
@@ -7563,6 +7431,30 @@
 		(uuid "08a8c14f-8913-4c46-8e2b-ef8fa8bb7fb9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 79.988 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "TDMS_B"
+		(shape input)
+		(at 191.77 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "14319b60-9d2f-4776-acfe-215e2080f6f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.77 138.43 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7646,6 +7538,150 @@
 			)
 		)
 	)
+	(global_label "TDMS_R"
+		(shape input)
+		(at 193.04 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "30b79801-e251-4da1-ac84-a641097d53cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 96.52 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ICELAB_ANALOG_PIN0"
+		(shape input)
+		(at 139.7 21.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f9cad70-17e8-4942-a7a9-6d6421a187f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 21.59 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ICELAB_ANALOG_PIN3"
+		(shape input)
+		(at 139.7 64.77 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "430e32ca-9acc-4e60-be25-33c941067de5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 64.77 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ETHERNET_P"
+		(shape input)
+		(at 27.94 127 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4c5a4600-45a8-452d-979a-0d6363bafb13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.94 127 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "INTERNAL_ANALOG_PIN0"
+		(shape input)
+		(at 85.09 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "50a962c6-d30b-4982-9d30-97f303364897")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.09 29.21 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "TDMS_CLK"
+		(shape input)
+		(at 191.77 148.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5bf42806-b8fd-43ca-bb84-225616a5b1ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.77 148.59 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "INTERNAL_ANALOG_PIN2"
 		(shape input)
 		(at 102.87 160.02 180)
@@ -7659,6 +7695,30 @@
 		(uuid "6c349277-d7b6-4f2a-ac32-a03056273a93")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 77.6294 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "INTERNAL_ANALOG_PIN2"
+		(shape input)
+		(at 85.09 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7cfa0ae7-09fe-42b0-aab7-693a1a6efb4a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.09 57.15 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7766,6 +7826,54 @@
 			)
 		)
 	)
+	(global_label "FPGA_USB_N"
+		(shape input)
+		(at 191.77 41.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b7773e9-6e72-4c66-8069-9f57b5735682")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.77 41.91 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ICELAB_ANALOG_PIN2"
+		(shape input)
+		(at 139.7 50.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d5cb9eb-48b0-40e0-a053-cc04d7925fcb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 50.8 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "ICELAB_ANALOG_PIN3"
 		(shape input)
 		(at 102.87 180.34 180)
@@ -7814,6 +7922,54 @@
 			)
 		)
 	)
+	(global_label "PUDDING_I_IN"
+		(shape input)
+		(at 34.29 30.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad4d0ff3-b4ac-4c65-bb47-6c376979472a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.29 30.48 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB_DP_UP"
+		(shape input)
+		(at 191.77 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb1590f8-d332-4083-803b-7dda6e5aec68")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.77 29.21 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "FPGA_USB_P"
 		(shape input)
 		(at 152.4 165.1 0)
@@ -7838,6 +7994,78 @@
 			)
 		)
 	)
+	(global_label "ICELAB_ANALOG_PIN1"
+		(shape input)
+		(at 139.7 36.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c3390a49-d3db-4b8e-babd-e060b9c4cccd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 36.83 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PUDDING_I_OUT"
+		(shape input)
+		(at 34.29 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c551d25c-a34b-4c9f-8ab8-138081c174ec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.29 46.99 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "INTERNAL_ANALOG_PIN1"
+		(shape input)
+		(at 85.09 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cc5866c0-de40-433b-bd89-a76563b1c957")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.09 43.18 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "TDMS_R"
 		(shape input)
 		(at 152.4 180.34 0)
@@ -7859,6 +8087,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "ETHERNET_N"
+		(shape input)
+		(at 27.94 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ec2a0f47-1c91-41e5-b58e-2aa66bf53f12")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.94 124.46 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)

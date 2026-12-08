@@ -2451,6 +2451,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 85.09) (xy 213.36 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05d864a2-5ed1-484e-8368-90f082a51a53")
+	)
+	(wire
+		(pts
 			(xy 124.46 129.54) (xy 125.73 129.54)
 		)
 		(stroke
@@ -2461,13 +2471,23 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 85.09) (xy 224.79 85.09)
+			(xy 187.96 92.71) (xy 187.96 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0d376a06-3eb4-4f37-a7c5-03b0d58f20b9")
+		(uuid "15083da6-8952-49ce-b6a1-c31c21ce4dd7")
+	)
+	(wire
+		(pts
+			(xy 109.22 119.38) (xy 125.73 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19cca0d1-5e85-4a3d-812e-afe86a76b912")
 	)
 	(wire
 		(pts
@@ -2581,13 +2601,13 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 121.92) (xy 224.79 121.92)
+			(xy 185.42 130.81) (xy 185.42 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3ebc17a3-eeaa-44e2-b7b9-5b0ec4d3a651")
+		(uuid "453f017f-12b1-44a9-af92-9ea7f1ca0451")
 	)
 	(wire
 		(pts
@@ -2631,6 +2651,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 85.09) (xy 200.66 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52bbf363-9689-420a-88c2-b6037e38cb5d")
+	)
+	(wire
+		(pts
 			(xy 165.1 127) (xy 167.64 127)
 		)
 		(stroke
@@ -2648,16 +2678,6 @@
 			(type default)
 		)
 		(uuid "5a77927d-ad0d-4510-b911-479ed15a3270")
-	)
-	(wire
-		(pts
-			(xy 199.39 121.92) (xy 187.96 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c9b0e33-86b4-4b01-8544-d18386778d8f")
 	)
 	(wire
 		(pts
@@ -2698,16 +2718,6 @@
 			(type default)
 		)
 		(uuid "5ed4f431-ca87-4d5b-8359-9393924f334f")
-	)
-	(wire
-		(pts
-			(xy 200.66 85.09) (xy 190.5 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ee8cc74-1b12-4a43-82e1-db65d6f82c4c")
 	)
 	(wire
 		(pts
@@ -2791,6 +2801,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 119.38) (xy 138.43 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad36a2f-8a45-4b5a-9e29-499d2dd606ad")
+	)
+	(wire
+		(pts
 			(xy 198.12 82.55) (xy 198.12 80.01)
 		)
 		(stroke
@@ -2841,6 +2861,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 121.92) (xy 199.39 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "816e9e5e-f602-4f8b-a5bd-5561f7363d9a")
+	)
+	(wire
+		(pts
 			(xy 199.39 119.38) (xy 196.85 119.38)
 		)
 		(stroke
@@ -2868,6 +2898,16 @@
 			(type default)
 		)
 		(uuid "89b22532-4d97-434e-a4f1-858067d84f8d")
+	)
+	(wire
+		(pts
+			(xy 109.22 128.27) (xy 109.22 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "900a84f7-36cf-4373-b4d4-894c3a4b867b")
 	)
 	(wire
 		(pts
@@ -2928,6 +2968,16 @@
 			(type default)
 		)
 		(uuid "9fc29b2c-2042-4f03-a965-5240cfcb64ae")
+	)
+	(wire
+		(pts
+			(xy 224.79 121.92) (xy 212.09 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4811ca6-83ca-4aed-bc24-eb5871ccdc47")
 	)
 	(wire
 		(pts
@@ -3001,6 +3051,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 93.98) (xy 226.06 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c63da261-1d5c-4152-b02e-d59d99e994c9")
+	)
+	(wire
+		(pts
 			(xy 212.09 119.38) (xy 217.17 119.38)
 		)
 		(stroke
@@ -3031,6 +3091,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 128.27) (xy 151.13 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca462185-42c2-43e1-8d7f-dd3a8cb6878a")
+	)
+	(wire
+		(pts
 			(xy 198.12 132.08) (xy 199.39 132.08)
 		)
 		(stroke
@@ -3048,16 +3118,6 @@
 			(type default)
 		)
 		(uuid "cc35acb0-954a-4fde-95f1-41a9808b3692")
-	)
-	(wire
-		(pts
-			(xy 114.3 119.38) (xy 125.73 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce564e30-4cdc-49b9-a5a3-4dad9ad170e6")
 	)
 	(wire
 		(pts
@@ -3111,16 +3171,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 119.38) (xy 151.13 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8b6a42b-5a54-412a-a316-6f0bc2775e82")
-	)
-	(wire
-		(pts
 			(xy 240.03 92.71) (xy 240.03 93.98)
 		)
 		(stroke
@@ -3159,245 +3209,15 @@
 		)
 		(uuid "fcfcec44-7025-4196-8402-8ecb9acd6def")
 	)
-	(label "GPIO19"
-		(at 124.46 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
+	(wire
+		(pts
+			(xy 224.79 130.81) (xy 224.79 121.92)
 		)
-		(uuid "0d080119-6368-450e-b3b4-3837219bf5bd")
-	)
-	(label "GPIO12"
-		(at 214.63 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(uuid "295fcea9-53ad-4da7-81ce-875f652413b4")
-	)
-	(label "GPIO20"
-		(at 139.7 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2b103878-cc3a-4e56-a232-5dbddc6ff322")
-	)
-	(label "GPIO14"
-		(at 214.63 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2cc0c3ee-6c3c-44df-bf74-b19f4d066923")
-	)
-	(label "GPIO31"
-		(at 213.36 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "32dccddb-4975-4daf-bf81-f7efd276bb52")
-	)
-	(label "GPIO15"
-		(at 214.63 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "47732273-42bd-44f8-9277-e8a560aceba2")
-	)
-	(label "GPIO17"
-		(at 124.46 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "565c5083-c96c-43bd-8f79-f90734deb6e1")
-	)
-	(label "GPIO27"
-		(at 198.12 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "611ba667-52a0-4511-9712-ddc2d36ed9dc")
-	)
-	(label "GPIO13"
-		(at 214.63 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65f18226-9570-467a-aea4-055631bdc263")
-	)
-	(label "GPIO9"
-		(at 199.39 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6cbc70e2-dec5-48ff-a0f4-7b91ca73f4b3")
-	)
-	(label "GPIO8"
-		(at 199.39 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "80e7bacd-ae66-4dd9-b150-14f5416eb020")
-	)
-	(label "GPIO26"
-		(at 198.12 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "90771ab8-cda0-47fe-accf-8c5000f301e9")
-	)
-	(label "GPIO16"
-		(at 124.46 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "91f4e008-f731-4c1f-b8e9-987255d94d07")
-	)
-	(label "GPIO11"
-		(at 199.39 87.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b1c318d5-cb67-4a10-ba57-bb43786162fc")
-	)
-	(label "GPIO28"
-		(at 213.36 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf46f8ab-9514-4fdb-a295-082a3e55d62c")
-	)
-	(label "GPIO18"
-		(at 124.46 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c07432c8-38bd-4295-92f9-0288e914d700")
-	)
-	(label "GPIO29"
-		(at 213.36 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c60c7d29-15e6-4b07-8dc2-dd34d4306dc5")
-	)
-	(label "GPIO21"
-		(at 139.7 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c7da1ce6-fb92-4fac-93b3-de1d080deefd")
-	)
-	(label "GPIO30"
-		(at 213.36 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "da114a14-b535-4e9b-ba94-7d58bdc12cb6")
-	)
-	(label "GPIO22"
-		(at 139.7 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e87059b6-231d-44c7-aa8a-814bc0a4147d")
-	)
-	(label "GPIO10"
-		(at 199.39 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f29f4526-198b-4905-acec-6b6f23fc07eb")
-	)
-	(label "GPIO24"
-		(at 198.12 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f40f2565-f034-464f-b271-9f789794c868")
-	)
-	(label "GPIO23"
-		(at 139.7 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f6faacfe-7ccb-407f-9751-1e30182d0fc7")
-	)
-	(label "GPIO25"
-		(at 198.12 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f9fe090c-70f1-40ad-a8d5-4b283064499e")
+		(uuid "ff339c39-149b-4cca-b826-6bbd302a82dc")
 	)
 	(global_label "GPIO19"
 		(shape input)
@@ -3420,6 +3240,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO19"
+		(shape input)
+		(at 124.46 121.92 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0d080119-6368-450e-b3b4-3837219bf5bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 121.92 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -3471,6 +3315,78 @@
 			)
 		)
 	)
+	(global_label "GPIO12"
+		(shape input)
+		(at 214.63 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "295fcea9-53ad-4da7-81ce-875f652413b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO20"
+		(shape input)
+		(at 139.7 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2b103878-cc3a-4e56-a232-5dbddc6ff322")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO14"
+		(shape input)
+		(at 214.63 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2cc0c3ee-6c3c-44df-bf74-b19f4d066923")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO21"
 		(shape input)
 		(at 86.36 97.79 0)
@@ -3495,6 +3411,30 @@
 			)
 		)
 	)
+	(global_label "GPIO31"
+		(shape input)
+		(at 213.36 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32dccddb-4975-4daf-bf81-f7efd276bb52")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO27"
 		(shape input)
 		(at 86.36 114.3 0)
@@ -3508,6 +3448,30 @@
 		(uuid "407344ea-d3fb-4bff-be47-5689f30c89b0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 96.2395 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO15"
+		(shape input)
+		(at 214.63 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "47732273-42bd-44f8-9277-e8a560aceba2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3591,6 +3555,54 @@
 			)
 		)
 	)
+	(global_label "GPIO17"
+		(shape input)
+		(at 124.46 127 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "565c5083-c96c-43bd-8f79-f90734deb6e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 127 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO27"
+		(shape input)
+		(at 198.12 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "611ba667-52a0-4511-9712-ddc2d36ed9dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 124.46 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "GPIO8"
 		(shape input)
 		(at 58.42 106.68 180)
@@ -3615,6 +3627,30 @@
 			)
 		)
 	)
+	(global_label "GPIO13"
+		(shape input)
+		(at 214.63 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "65f18226-9570-467a-aea4-055631bdc263")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO3"
 		(shape input)
 		(at 58.42 92.71 180)
@@ -3628,6 +3664,30 @@
 		(uuid "68af6943-898b-40b9-a711-440c066b60a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 49.75 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO9"
+		(shape input)
+		(at 199.39 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6cbc70e2-dec5-48ff-a0f4-7b91ca73f4b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.39 92.71 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3711,6 +3771,78 @@
 			)
 		)
 	)
+	(global_label "GPIO8"
+		(shape input)
+		(at 199.39 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "80e7bacd-ae66-4dd9-b150-14f5416eb020")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.39 95.25 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO26"
+		(shape input)
+		(at 198.12 127 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90771ab8-cda0-47fe-accf-8c5000f301e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 127 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO16"
+		(shape input)
+		(at 124.46 129.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "91f4e008-f731-4c1f-b8e9-987255d94d07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 129.54 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "GPIO5"
 		(shape input)
 		(at 58.42 97.79 180)
@@ -3772,6 +3904,30 @@
 		(uuid "af90d1af-19e8-445c-8656-384f2ba11453")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 48.5405 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO11"
+		(shape input)
+		(at 199.39 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b1c318d5-cb67-4a10-ba57-bb43786162fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.39 87.63 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3868,6 +4024,102 @@
 		(uuid "bebda2f4-bc39-4597-97a7-6afd56099aa1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 96.2395 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO28"
+		(shape input)
+		(at 213.36 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bf46f8ab-9514-4fdb-a295-082a3e55d62c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.36 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO18"
+		(shape input)
+		(at 124.46 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c07432c8-38bd-4295-92f9-0288e914d700")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 124.46 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO29"
+		(shape input)
+		(at 213.36 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c60c7d29-15e6-4b07-8dc2-dd34d4306dc5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO21"
+		(shape input)
+		(at 139.7 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c7da1ce6-fb92-4fac-93b3-de1d080deefd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3999,6 +4251,30 @@
 			)
 		)
 	)
+	(global_label "GPIO30"
+		(shape input)
+		(at 213.36 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da114a14-b535-4e9b-ba94-7d58bdc12cb6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.36 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO18"
 		(shape input)
 		(at 86.36 90.17 0)
@@ -4108,6 +4384,126 @@
 		(uuid "e6e888e0-c468-4721-8110-9ef2d709a28a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 49.75 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO22"
+		(shape input)
+		(at 139.7 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e87059b6-231d-44c7-aa8a-814bc0a4147d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO10"
+		(shape input)
+		(at 199.39 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f29f4526-198b-4905-acec-6b6f23fc07eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.39 90.17 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO24"
+		(shape input)
+		(at 198.12 132.08 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f40f2565-f034-464f-b271-9f789794c868")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 132.08 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO23"
+		(shape input)
+		(at 139.7 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6faacfe-7ccb-407f-9751-1e30182d0fc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO25"
+		(shape input)
+		(at 198.12 129.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f9fe090c-70f1-40ad-a8d5-4b283064499e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 129.54 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4351,7 +4747,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 119.38 0)
+		(at 151.13 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4362,7 +4758,7 @@
 		(fields_autoplaced yes)
 		(uuid "11a7a562-9a5a-49ad-a1bd-36de6040fa25")
 		(property "Reference" "#PWR074"
-			(at 151.13 125.73 0)
+			(at 151.13 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4373,7 +4769,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 124.46 0)
+			(at 151.13 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4383,7 +4779,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 119.38 0)
+			(at 151.13 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4394,7 +4790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 119.38 0)
+			(at 151.13 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4405,7 +4801,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 119.38 0)
+			(at 151.13 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4664,7 +5060,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 224.79 121.92 0)
+		(at 224.79 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4675,7 +5071,7 @@
 		(fields_autoplaced yes)
 		(uuid "331e540a-50e2-4dde-a6da-c29a861ee17f")
 		(property "Reference" "#PWR083"
-			(at 224.79 128.27 0)
+			(at 224.79 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4686,7 +5082,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 224.79 127 0)
+			(at 224.79 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4696,7 +5092,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 224.79 121.92 0)
+			(at 224.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4707,7 +5103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 224.79 121.92 0)
+			(at 224.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4718,7 +5114,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 224.79 121.92 0)
+			(at 224.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4742,7 +5138,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 224.79 85.09 0)
+		(at 226.06 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4753,7 +5149,7 @@
 		(fields_autoplaced yes)
 		(uuid "38313dac-c6c4-4180-999d-7477bdfb1451")
 		(property "Reference" "#PWR084"
-			(at 224.79 91.44 0)
+			(at 226.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +5160,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 224.79 90.17 0)
+			(at 226.06 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4774,7 +5170,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 224.79 85.09 0)
+			(at 226.06 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4785,7 +5181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 224.79 85.09 0)
+			(at 226.06 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4796,7 +5192,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 224.79 85.09 0)
+			(at 226.06 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5826,7 +6222,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 187.96 121.92 0)
+		(at 185.42 130.81 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5838,7 +6234,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a5a1a97-8313-47f9-a550-92082b3a6b33")
 		(property "Reference" "#PWR077"
-			(at 187.96 128.27 0)
+			(at 185.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5849,7 +6245,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 187.96 127 0)
+			(at 185.42 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5859,7 +6255,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 121.92 0)
+			(at 185.42 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5870,7 +6266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 121.92 0)
+			(at 185.42 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5881,7 +6277,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 121.92 0)
+			(at 185.42 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6351,7 +6747,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 190.5 85.09 0)
+		(at 187.96 92.71 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6363,7 +6759,7 @@
 		(fields_autoplaced yes)
 		(uuid "ccfba3b2-7d3e-4e3d-9a1f-5bf2061779ae")
 		(property "Reference" "#PWR078"
-			(at 190.5 91.44 0)
+			(at 187.96 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6374,7 +6770,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 90.17 0)
+			(at 187.96 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6384,7 +6780,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 85.09 0)
+			(at 187.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6791,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 85.09 0)
+			(at 187.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6406,7 +6802,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 85.09 0)
+			(at 187.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6794,7 +7190,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 119.38 0)
+		(at 109.22 128.27 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6806,7 +7202,7 @@
 		(fields_autoplaced yes)
 		(uuid "ffa53e03-c73d-49ba-868b-57376b4d032b")
 		(property "Reference" "#PWR071"
-			(at 114.3 125.73 0)
+			(at 109.22 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,7 +7213,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 124.46 0)
+			(at 109.22 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6827,7 +7223,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 119.38 0)
+			(at 109.22 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6838,7 +7234,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 119.38 0)
+			(at 109.22 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6849,7 +7245,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 119.38 0)
+			(at 109.22 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
