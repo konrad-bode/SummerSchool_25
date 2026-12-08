@@ -3852,7 +3852,7 @@
 			(uuid "a7f22902-d395-40a0-b11e-ea694664dc9c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4152,7 +4152,7 @@
 			(uuid "4e4231a5-41a0-42da-ba98-53d7bb9789d8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11681,7 +11681,7 @@
 			(uuid "32c7aa47-d2d0-4a2b-8837-a4cb99e12daa")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11981,7 +11981,7 @@
 			(uuid "44bf671c-61dd-4253-b0a6-18d8ddae5df0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12281,7 +12281,7 @@
 			(uuid "a6dcccc8-9d8c-4b0a-845e-1b284948bcbd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19150,7 +19150,7 @@
 			(uuid "df30654d-dc6d-4771-88c2-01daae90014a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19450,7 +19450,7 @@
 			(uuid "1f769172-fc11-4e9b-9015-7af2ae13b4e0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21812,7 +21812,7 @@
 			(uuid "ba4e392d-455e-4b82-af9d-d9af5e9c2c7b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27050,7 +27050,7 @@
 			(uuid "173b804a-fbe0-404f-bfb1-54ad8e6652b3")
 		)
 		(embedded_fonts no)
-		(model "kicad-embed://rpi_rp2350a.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31636,7 +31636,7 @@
 			(uuid "0b98d698-872b-4f96-9928-22f4c99014a2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/SMA_Amphenol_132134-10_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
