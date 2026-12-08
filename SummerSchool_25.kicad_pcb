@@ -35333,6 +35333,39 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "N"
+		(at 108.2 77.3 0)
+		(layer "F.SilkS")
+		(uuid "3d41b768-d018-4cf2-a96f-4458cfc82765")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "P"
+		(at 110.74 77.3 0)
+		(layer "F.SilkS")
+		(uuid "0e09ec59-ff6e-451d-9935-84c7d4884cc6")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "G"
+		(at 113.28 77.3 0)
+		(layer "F.SilkS")
+		(uuid "f995d220-5f8a-41a4-b9fa-face3b7ae69d")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
 	(gr_text "ethernet"
 		(at 106.9 72.6 0)
 		(layer "F.SilkS")
