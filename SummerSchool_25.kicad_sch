@@ -9367,7 +9367,7 @@
 	)
 	(text "RESET"
 		(exclude_from_sim no)
-		(at 67.056 109.982 0)
+		(at 67.31 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9377,7 +9377,7 @@
 	)
 	(text "RPI FLASH"
 		(exclude_from_sim no)
-		(at 18.542 155.956 0)
+		(at 19.05 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9388,7 +9388,7 @@
 	)
 	(text "INDICATION LEDs\n"
 		(exclude_from_sim no)
-		(at 21.844 57.912 0)
+		(at 21.59 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9399,7 +9399,7 @@
 	)
 	(text "FPGA_POWER"
 		(exclude_from_sim no)
-		(at 129.032 170.942 0)
+		(at 129.54 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9410,7 +9410,7 @@
 	)
 	(text "FPGA CORE ldo\n"
 		(exclude_from_sim no)
-		(at 184.658 125.476 0)
+		(at 184.15 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9421,7 +9421,7 @@
 	)
 	(text "FPGA FLASH"
 		(exclude_from_sim no)
-		(at 77.978 137.668 0)
+		(at 77.47 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9432,7 +9432,7 @@
 	)
 	(text "Bootmode"
 		(exclude_from_sim no)
-		(at 17.78 109.728 0)
+		(at 17.78 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9440,9 +9440,31 @@
 		)
 		(uuid "fb01596c-214d-4622-8c4e-7d95f8433b6f")
 	)
+	(text "ASIC in reset by default (R4)\nGPIO5 high = run, low = reset\nSW2 = manual reset"
+		(exclude_from_sim no)
+		(at 38.1 113.03 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "aa7d4df4-79b1-4c6f-89f5-3b249652e654")
+	)
+	(text "SW1 = BOOTSEL\nhold while plugging in\nUSB for RP2350 USB boot"
+		(exclude_from_sim no)
+		(at 13.97 113.03 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "68694035-3a04-4e15-b27a-248af2aacca5")
+	)
 	(text "LDO"
 		(exclude_from_sim no)
-		(at 15.24 14.732 0)
+		(at 15.24 15.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9657,12 +9679,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72036aa0-e427-42e9-9104-dd897cd4f84f")
-	)
-	(junction
-		(at 22.86 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76e8bb5b-32ce-40c9-bf43-3ff27fff5657")
 	)
 	(junction
 		(at 185.42 140.97)
@@ -10504,16 +10520,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 123.19) (xy 22.86 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fe4536f-5635-46a9-9e3f-0f1790554b88")
-	)
-	(wire
-		(pts
 			(xy 196.85 96.52) (xy 198.12 96.52)
 		)
 		(stroke
@@ -10584,7 +10590,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 125.73) (xy 29.21 125.73)
+			(xy 22.86 125.73) (xy 25.4 125.73)
 		)
 		(stroke
 			(width 0)
@@ -11261,16 +11267,6 @@
 			(type default)
 		)
 		(uuid "afa7dab5-3f14-4bd7-81a1-a77ab089b7fd")
-	)
-	(wire
-		(pts
-			(xy 22.86 113.03) (xy 22.86 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b083637f-1698-4d49-8edd-d5c481290015")
 	)
 	(wire
 		(pts
@@ -12123,7 +12119,7 @@
 		(uuid "51339671-b460-4962-ab35-882a6147c465")
 	)
 	(label "~{QSPI_SS}"
-		(at 24.13 125.73 0)
+		(at 25.4 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -23480,110 +23476,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 22.86 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "e4f767a7-9005-4e25-aed2-9967de36014c")
-		(property "Reference" "R1"
-			(at 25.4 118.1099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 25.4 120.6499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 21.082 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 22.86 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 22.86 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-0710KL"
-			(at 22.86 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2756bee1-7d3c-4ea7-9a16-68fa52822168")
-		)
-		(pin "1"
-			(uuid "d2f538c3-f138-4a10-a575-96b6e07d5254")
-		)
-		(instances
-			(project "SummerSchool_25"
-				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "SolderJumper_2_Bridged_2")
 		(lib_id "Jumper:SolderJumper_2_Bridged")
 		(at 109.22 153.67 0)
@@ -24295,83 +24187,6 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 22.86 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f7be3273-a7c1-4b24-980a-7cc7f10209e6")
-		(property "Reference" "#PWR02"
-			(at 22.86 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 26.67 110.998 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 22.86 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 22.86 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5f687818-4db8-439f-a970-82ac299990b2")
-		)
-		(instances
-			(project "SummerSchool_25"
-				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
