@@ -237,7 +237,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c4676318-32d4-46c2-bc23-0849764b81c7/e2e24b71-5891-4af3-988a-e2c692065dc4")
 		(sheetname "/Mezzanine Connector/")
-		(sheetfile "untitled.kicad_sch")
+		(sheetfile "mezzanine_connector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12933,7 +12933,7 @@
 		)
 		(path "/c4676318-32d4-46c2-bc23-0849764b81c7/a41a219b-f9a2-4218-8d17-3d317a8a7785")
 		(sheetname "/Mezzanine Connector/")
-		(sheetfile "untitled.kicad_sch")
+		(sheetfile "mezzanine_connector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -27228,7 +27228,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c4676318-32d4-46c2-bc23-0849764b81c7/528f2a43-bb30-408a-82e7-a6f78039eec6")
 		(sheetname "/Mezzanine Connector/")
-		(sheetfile "untitled.kicad_sch")
+		(sheetfile "mezzanine_connector.kicad_sch")
 		(units
 			(unit
 				(name "A")

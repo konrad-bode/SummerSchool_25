@@ -25052,7 +25052,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "mezzanine_connector.kicad_sch"
 			(at 82.55 92.0246 0)
 			(show_name no)
 			(do_not_autoplace no)
