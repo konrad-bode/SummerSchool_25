@@ -6060,6 +6060,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 29.21) (xy 254 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17a7268b-7b51-4cec-b6ae-7eae11f8ad13")
+	)
+	(wire
+		(pts
 			(xy 115.57 127) (xy 113.03 127)
 		)
 		(stroke
@@ -6090,7 +6100,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 127) (xy 40.64 127)
+			(xy 27.94 127) (xy 40.64 127)
 		)
 		(stroke
 			(width 0)
@@ -6137,16 +6147,6 @@
 			(type default)
 		)
 		(uuid "23f89c6a-34f9-48db-aca2-906f1beab92d")
-	)
-	(wire
-		(pts
-			(xy 193.04 96.52) (xy 205.74 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26ed7bc6-08b6-4201-bc64-1743896fbeef")
 	)
 	(wire
 		(pts
@@ -6197,16 +6197,6 @@
 			(type default)
 		)
 		(uuid "340a2f66-7598-4cf9-b059-e1ca6322df1c")
-	)
-	(wire
-		(pts
-			(xy 181.61 148.59) (xy 196.85 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "347960c6-be87-426d-8002-5551fbe1f032")
 	)
 	(wire
 		(pts
@@ -6320,6 +6310,26 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 148.59) (xy 196.85 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bb6c5b6-e7bf-4f49-9d06-06b56fc85208")
+	)
+	(wire
+		(pts
+			(xy 193.04 96.52) (xy 205.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d9715ce-a9b4-4c76-97a1-eaedfade7443")
+	)
+	(wire
+		(pts
 			(xy 222.25 151.13) (xy 242.57 151.13)
 		)
 		(stroke
@@ -6367,6 +6377,16 @@
 			(type default)
 		)
 		(uuid "511685b4-a432-462a-a48c-54039989f780")
+	)
+	(wire
+		(pts
+			(xy 190.5 29.21) (xy 223.52 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5140104f-7073-4059-a156-cbcc502b0916")
 	)
 	(wire
 		(pts
@@ -6430,13 +6450,13 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 29.21) (xy 223.52 29.21)
+			(xy 191.77 138.43) (xy 196.85 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5e2d1c54-9d81-402a-a63b-c56317d3d0df")
+		(uuid "60378008-72b6-4896-aecf-efc046a07b3b")
 	)
 	(wire
 		(pts
@@ -6510,16 +6530,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 29.21) (xy 254 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77384f1d-19e9-4a27-bd98-3d1736765de2")
-	)
-	(wire
-		(pts
 			(xy 76.2 85.09) (xy 80.01 85.09)
 		)
 		(stroke
@@ -6527,6 +6537,16 @@
 			(type default)
 		)
 		(uuid "7a2365bf-e992-49be-930b-c69843ef0b22")
+	)
+	(wire
+		(pts
+			(xy 190.5 46.99) (xy 195.58 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c054625-7a7d-47c4-8aaf-f44df1d84e45")
 	)
 	(wire
 		(pts
@@ -6540,7 +6560,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 124.46) (xy 40.64 124.46)
+			(xy 27.94 124.46) (xy 40.64 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6607,26 +6627,6 @@
 			(type default)
 		)
 		(uuid "90e16a9a-82ad-41a6-8053-df419989a4c1")
-	)
-	(wire
-		(pts
-			(xy 181.61 138.43) (xy 196.85 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94630e20-77aa-41df-b5af-e880dab96008")
-	)
-	(wire
-		(pts
-			(xy 179.07 46.99) (xy 195.58 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9531c31a-f485-4ee1-84c8-29344ca9f48e")
 	)
 	(wire
 		(pts
@@ -6990,7 +6990,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 41.91) (xy 195.58 41.91)
+			(xy 190.5 41.91) (xy 195.58 41.91)
 		)
 		(stroke
 			(width 0)
@@ -7169,32 +7169,32 @@
 		(uuid "ffbd42cd-d70f-428a-becb-5f2db69e4522")
 	)
 	(label "FPGA_USB_P"
-		(at 181.61 46.99 0)
+		(at 190.5 46.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "04a78209-db91-432d-8b8a-8e1487863ad3")
 	)
 	(label "TDMS_G"
-		(at 195.58 106.68 0)
+		(at 193.04 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "07e480e1-fb00-4ea9-b818-8965ae1e8791")
 	)
 	(label "TDMS_B"
-		(at 185.42 138.43 0)
+		(at 191.77 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "14319b60-9d2f-4776-acfe-215e2080f6f1")
 	)
@@ -7209,12 +7209,12 @@
 		(uuid "2a3458db-0f16-47fc-a96b-3a137f850b71")
 	)
 	(label "TDMS_R"
-		(at 195.58 96.52 0)
+		(at 193.04 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "30b79801-e251-4da1-ac84-a641097d53cd")
 	)
@@ -7239,12 +7239,12 @@
 		(uuid "430e32ca-9acc-4e60-be25-33c941067de5")
 	)
 	(label "ETHERNET_P"
-		(at 24.13 127 0)
+		(at 27.94 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4c5a4600-45a8-452d-979a-0d6363bafb13")
 	)
@@ -7269,12 +7269,12 @@
 		(uuid "520ac0c0-d7df-451a-9736-7979f8eae7b1")
 	)
 	(label "TDMS_CLK"
-		(at 185.42 148.59 0)
+		(at 191.77 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "5bf42806-b8fd-43ca-bb84-225616a5b1ee")
 	)
@@ -7329,12 +7329,12 @@
 		(uuid "8d03c8f3-ca21-4308-b9ef-13d5831f4fcb")
 	)
 	(label "FPGA_USB_N"
-		(at 181.61 41.91 0)
+		(at 190.5 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9b7773e9-6e72-4c66-8069-9f57b5735682")
 	)
@@ -7389,12 +7389,12 @@
 		(uuid "ad4d0ff3-b4ac-4c65-bb47-6c376979472a")
 	)
 	(label "USB_DP_UP"
-		(at 182.88 29.21 0)
+		(at 190.5 29.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "bb1590f8-d332-4083-803b-7dda6e5aec68")
 	)
@@ -7449,22 +7449,22 @@
 		(uuid "d600f363-23dd-4dfd-be48-2a4c4952a236")
 	)
 	(label "vbus_int"
-		(at 245.11 29.21 0)
+		(at 245.11 29.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "de90a9e0-5db6-4fd1-b780-8cbeba23b51e")
 	)
 	(label "ETHERNET_N"
-		(at 24.13 124.46 0)
+		(at 27.94 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ec2a0f47-1c91-41e5-b58e-2aa66bf53f12")
 	)
