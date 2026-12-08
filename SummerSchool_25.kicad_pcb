@@ -12720,7 +12720,7 @@
 			)
 		)
 	)
-	(footprint "footprints:AMPHENOL_10164227-0701A1RLF"
+	(footprint "SummerSchool:AMPHENOL_10164227-0701A1RLF"
 		(layer "F.Cu")
 		(uuid "6ff91a55-3395-4070-80db-8c62168fcf77")
 		(at 112.12 89.3 90)

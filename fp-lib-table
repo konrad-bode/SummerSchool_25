@@ -3,4 +3,5 @@
 	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/Libraries/AP7361C_33Y5_13/KiCADv6/footprints.pretty") (options "") (descr ""))
 	(lib (name "10164227_0701A1RLF") (type "KiCad") (uri "${KIPRJMOD}/Libraries/10164227_0701A1RLF") (options "") (descr ""))
 	(lib (name "10164228_0701A1RLF(1)") (type "KiCad") (uri "${KIPRJMOD}/Libraries/10164228_0701A1RLF(1)") (options "") (descr ""))
+	(lib (name "SummerSchool") (type "KiCad") (uri "${KIPRJMOD}/SummerSchool.pretty") (options "") (descr ""))
 )
