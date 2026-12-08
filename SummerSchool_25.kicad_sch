@@ -17496,7 +17496,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "yellow"
+		(property "Value" "green"
 			(at 35.56 89.2174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17562,7 +17562,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C191KSKT"
+		(property "MPN" "LTST-C191KGKT"
 			(at 31.75 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24498,7 +24498,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "yellow"
+		(property "Value" "green"
 			(at 52.07 89.2174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24564,7 +24564,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C191KSKT"
+		(property "MPN" "LTST-C191KGKT"
 			(at 48.26 86.36 0)
 			(hide yes)
 			(show_name no)

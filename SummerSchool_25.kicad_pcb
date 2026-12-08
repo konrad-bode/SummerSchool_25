@@ -8021,7 +8021,7 @@
 				)
 			)
 		)
-		(property "Value" "yellow"
+		(property "Value" "green"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "8e6abe79-c15b-4cc2-afcb-bb7a47efca51")
@@ -8066,7 +8066,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C191KSKT"
+		(property "MPN" "LTST-C191KGKT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28767,7 +28767,7 @@
 				)
 			)
 		)
-		(property "Value" "yellow"
+		(property "Value" "green"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "34526aef-1672-41bf-8e03-e74a5b3afdea")
@@ -28812,7 +28812,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C191KSKT"
+		(property "MPN" "LTST-C191KGKT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
