@@ -742,7 +742,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Custom_Library:AP7361C-33Y5-13"
+		(symbol "Custom_Library:AP7361C-Y5-13"
 			(pin_names
 				(offset 0.254)
 			)
@@ -783,7 +783,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "AP7361C-33Y5-13"
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7361C.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -795,7 +795,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1 A low-dropout regulator, adjustable output, SOT-89-5 (Diodes AP7361C-Y5)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -816,7 +816,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "AP7361C-33Y5-13"
+			(property "ki_keywords" "AP7361C-Y5-13 LDO adjustable"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -838,7 +838,7 @@
 					)
 				)
 			)
-			(symbol "AP7361C-33Y5-13_0_1"
+			(symbol "AP7361C-Y5-13_0_1"
 				(polyline
 					(pts
 						(xy 13.97 2.54) (xy 13.97 -10.16)
@@ -905,7 +905,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at 22.86 -17.78 90)
 					(length 7.62)
 					(name "GND"
@@ -923,7 +923,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 40.64 -5.08 180)
 					(length 7.62)
 					(name "ADJ/NC"
@@ -960,7 +960,7 @@
 					)
 				)
 			)
-			(symbol "AP7361C-33Y5-13_1_1"
+			(symbol "AP7361C-Y5-13_1_1"
 				(pin power_out line
 					(at 40.64 -2.54 180)
 					(length 7.62)
@@ -5236,1448 +5236,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SummerSchool_Breakout_1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J1"
-				(at -7.874 32.258 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SummerSchool_Breakout"
-				(at -0.635 26.67 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "SummerSchool:SummerSchool_WireBond"
-				(at 2.032 -28.448 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 2.54 20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "SummerSchool 25 breakout pinout"
-				(at 1.778 -26.162 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SummerSchool_Breakout_1_1_1"
-				(rectangle
-					(start -6.35 5.08)
-					(end 8.89 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "1v2"
-					(at 1.778 2.54 0)
-					(effects
-						(font
-							(size 0.8 0.8)
-						)
-					)
-				)
-				(text "3v3"
-					(at 1.778 0 0)
-					(effects
-						(font
-							(size 0.8 0.8)
-						)
-					)
-				)
-				(text "POWER"
-					(at 7.62 -0.254 900)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 -2.54 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "VDDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "VDDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SummerSchool_Breakout_1_2_1"
-				(rectangle
-					(start -10.16 27.94)
-					(end 13.97 -19.05)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "SYS"
-					(at -7.874 26.416 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(text "SPI"
-					(at -7.874 -6.858 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(text "SETTINGS\n"
-					(at -6.35 18.542 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 16.51 0)
-					(length 2.54)
-					(name "FPGA_MODE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "49"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -12.7 8.89 0)
-					(length 2.54)
-					(name "CONFIG_TRIGGER"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "50"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -12.7 11.43 0)
-					(length 2.54)
-					(name "CONFIG_BUSY"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "51"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 13.97 0)
-					(length 2.54)
-					(name "CONFIG_CONFIGURED"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "52"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input inverted
-					(at -12.7 24.13 0)
-					(length 2.54)
-					(name "RESET_N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "55"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 21.59 0)
-					(length 2.54)
-					(name "CLOCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "56"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -11.43 0)
-					(length 2.54)
-					(name "FPGA_CS_N"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "57"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -8.89 0)
-					(length 2.54)
-					(name "FPGA_SCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "58"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -13.97 0)
-					(length 2.54)
-					(name "FPGA_MOSI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "59"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -16.51 0)
-					(length 2.54)
-					(name "FPGA_MISO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "60"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "FPGA_CONFIG_SLOT[0]"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "61"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 2.54)
-					(name "FPGA_CONFIG_SLOT[1]"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "62"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 2.54 0)
-					(length 2.54)
-					(name "FPGA_CONFIG_SLOT[2]"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "63"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 5.08 0)
-					(length 2.54)
-					(name "FPGA_CONFIG_SLOT[3]"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "64"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SummerSchool_Breakout_1_3_1"
-				(rectangle
-					(start -11.43 25.4)
-					(end 11.43 -20.32)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "FPGA I/O"
-					(at 0.508 24.13 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 20.32 180)
-					(length 2.54)
-					(name "GPIO16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 17.78 180)
-					(length 2.54)
-					(name "GPIO17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 15.24 180)
-					(length 2.54)
-					(name "GPIO18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 12.7 180)
-					(length 2.54)
-					(name "GPIO19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 10.16 180)
-					(length 2.54)
-					(name "GPIO20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 7.62 180)
-					(length 2.54)
-					(name "GPIO21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 5.08 180)
-					(length 2.54)
-					(name "GPIO22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 2.54 180)
-					(length 2.54)
-					(name "GPIO23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -1.27 180)
-					(length 2.54)
-					(name "GPIO24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -3.81 180)
-					(length 2.54)
-					(name "GPIO25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -6.35 180)
-					(length 2.54)
-					(name "GPIO26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -8.89 180)
-					(length 2.54)
-					(name "GPIO27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -11.43 180)
-					(length 2.54)
-					(name "GPIO28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -13.97 180)
-					(length 2.54)
-					(name "GPIO29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -16.51 180)
-					(length 2.54)
-					(name "GPIO30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -19.05 180)
-					(length 2.54)
-					(name "GPIO31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -19.05 0)
-					(length 2.54)
-					(name "GPIO15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -16.51 0)
-					(length 2.54)
-					(name "GPIO14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -13.97 0)
-					(length 2.54)
-					(name "GPIO13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -11.43 0)
-					(length 2.54)
-					(name "GPIO12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -8.89 0)
-					(length 2.54)
-					(name "GPIO11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "37"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -6.35 0)
-					(length 2.54)
-					(name "GPIO10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -3.81 0)
-					(length 2.54)
-					(name "GPIO9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 -1.27 0)
-					(length 2.54)
-					(name "GPIO8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 2.54 0)
-					(length 2.54)
-					(name "GPIO7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 5.08 0)
-					(length 2.54)
-					(name "GPIO6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 7.62 0)
-					(length 2.54)
-					(name "GPIO5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 10.16 0)
-					(length 2.54)
-					(name "GPIO4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 12.7 0)
-					(length 2.54)
-					(name "GPIO3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "45"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 15.24 0)
-					(length 2.54)
-					(name "GPIO2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 17.78 0)
-					(length 2.54)
-					(name "GPIO1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -13.97 20.32 0)
-					(length 2.54)
-					(name "GPIO0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "48"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SummerSchool_Breakout_1_4_1"
-				(rectangle
-					(start -22.86 24.13)
-					(end 21.59 -13.97)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "USB"
-					(at -20.828 18.288 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(text "HDMI"
-					(at -20.066 -2.032 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(text "ETHERNET"
-					(at -18.542 7.112 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(text "PROJECT SPECIFIC PINS"
-					(at -1.778 22.098 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(text "INTERNAL_ANALOG\n"
-					(at 14.732 18.796 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(text "PUDDING\n"
-					(at 17.526 6.858 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(text "ICELAB\n"
-					(at 18.542 -1.778 0)
-					(effects
-						(font
-							(size 0.9 0.9)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 16.51 180)
-					(length 2.54)
-					(name "INTERNAL_ANALOG_PIN2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 13.97 180)
-					(length 2.54)
-					(name "INTERNAL_ANALOG_PIN1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 11.43 180)
-					(length 2.54)
-					(name "INTERNAL_ANALOG_PIN0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -25.4 5.08 0)
-					(length 2.54)
-					(name "ETHERNET_DN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -25.4 2.54 0)
-					(length 2.54)
-					(name "ETHERNET_DP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 -3.81 180)
-					(length 2.54)
-					(name "ICELAB_ANALOG_PIN3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 -6.35 180)
-					(length 2.54)
-					(name "ICELAB_ANALOG_PIN2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 -8.89 180)
-					(length 2.54)
-					(name "ICELAB_ANALOG_PIN1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 -11.43 180)
-					(length 2.54)
-					(name "ICELAB_ANALOG_PIN0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -25.4 -11.43 0)
-					(length 2.54)
-					(name "TDMS_CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -25.4 -3.81 0)
-					(length 2.54)
-					(name "TMDS_R"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -25.4 -6.35 0)
-					(length 2.54)
-					(name "TDMS_G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -25.4 -8.89 0)
-					(length 2.54)
-					(name "TDMS_B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -25.4 16.51 0)
-					(length 2.54)
-					(name "USB_DP_UP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -25.4 13.97 0)
-					(length 2.54)
-					(name "USB_DN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -25.4 11.43 0)
-					(length 2.54)
-					(name "USB_DP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 2.54 180)
-					(length 2.54)
-					(name "PUDDING_I_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "53"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 24.13 5.08 180)
-					(length 2.54)
-					(name "PUDDING_I_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "54"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -9353,6 +7911,16 @@
 		)
 		(uuid "fa1fcff9-622a-4064-bb82-4f118078829a")
 	)
+	(text "RP2350 Reset"
+		(exclude_from_sim no)
+		(at 181.61 46.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "1d1d79dc-83fa-40dc-8ce1-e404c58aef14")
+	)
 	(text "Connectivity"
 		(exclude_from_sim no)
 		(at 73.66 71.12 0)
@@ -9365,9 +7933,20 @@
 		)
 		(uuid "59a9fa09-cbe5-446c-b014-4b98231c2703")
 	)
+	(text "SW1 = BOOTSEL\nhold while plugging in\nUSB for RP2350 USB boot"
+		(exclude_from_sim no)
+		(at 13.97 113.03 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "68694035-3a04-4e15-b27a-248af2aacca5")
+	)
 	(text "RESET"
 		(exclude_from_sim no)
-		(at 67.056 109.982 0)
+		(at 67.31 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9377,7 +7956,7 @@
 	)
 	(text "RPI FLASH"
 		(exclude_from_sim no)
-		(at 18.542 155.956 0)
+		(at 19.05 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9388,7 +7967,7 @@
 	)
 	(text "INDICATION LEDs\n"
 		(exclude_from_sim no)
-		(at 21.844 57.912 0)
+		(at 21.59 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9399,7 +7978,7 @@
 	)
 	(text "FPGA_POWER"
 		(exclude_from_sim no)
-		(at 129.032 170.942 0)
+		(at 129.54 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9408,9 +7987,20 @@
 		)
 		(uuid "a0bd64df-e797-4cd5-aacd-578bf83fc566")
 	)
+	(text "ASIC in reset by default (R4)\nGPIO5 high = run, low = reset\nSW2 = manual reset"
+		(exclude_from_sim no)
+		(at 38.1 113.03 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "aa7d4df4-79b1-4c6f-89f5-3b249652e654")
+	)
 	(text "FPGA CORE ldo\n"
 		(exclude_from_sim no)
-		(at 184.658 125.476 0)
+		(at 184.15 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9421,7 +8011,7 @@
 	)
 	(text "FPGA FLASH"
 		(exclude_from_sim no)
-		(at 77.978 137.668 0)
+		(at 77.47 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9432,7 +8022,7 @@
 	)
 	(text "Bootmode"
 		(exclude_from_sim no)
-		(at 17.78 109.728 0)
+		(at 17.78 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9442,7 +8032,7 @@
 	)
 	(text "LDO"
 		(exclude_from_sim no)
-		(at 15.24 14.732 0)
+		(at 15.24 15.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9453,8 +8043,8 @@
 	)
 	(text_box "GPIO15 -> -\nGPIO16 -> SPI0 RX\nGPIO17 -> SPI0 CSn\nGPIO18 -> SPI0 SCK\nGPIO19 -> SPI0 TX\nGPIO20 -> SPI0 RX\nGPIO21 -> SPI0 CSn\nGPIO22 -> SPI0 SCK"
 		(exclude_from_sim no)
-		(at 257.81 69.85 0)
-		(size 26.67 20.32)
+		(at 257.81 70.2741 0)
+		(size 25.4 19.8959)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -9605,6 +8195,12 @@
 		(uuid "5cfb7fbd-de5d-4640-bcba-abe61e61fb84")
 	)
 	(junction
+		(at 101.6 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f0b70d4-becb-4657-babc-560bf811c3ff")
+	)
+	(junction
 		(at 114.3 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9651,12 +8247,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72036aa0-e427-42e9-9104-dd897cd4f84f")
-	)
-	(junction
-		(at 22.86 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76e8bb5b-32ce-40c9-bf43-3ff27fff5657")
 	)
 	(junction
 		(at 185.42 140.97)
@@ -9749,7 +8339,7 @@
 		(uuid "ac978f6d-9ccc-467d-9c38-4e3a6869c887")
 	)
 	(junction
-		(at 41.91 128.27)
+		(at 55.88 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc2b19da-8460-4b12-9213-5e2f9d0cddbe")
@@ -9789,6 +8379,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c815b876-e767-491a-a789-b0380cfc79c1")
+	)
+	(junction
+		(at 48.26 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce6437c1-2ab8-4726-bc3a-0df70da83c75")
 	)
 	(junction
 		(at 91.44 143.51)
@@ -9868,12 +8464,6 @@
 		(color 0 0 0 0)
 		(uuid "fd7b40f8-050f-4034-87b0-b46fb2f47679")
 	)
-	(junction
-		(at 58.42 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe573cf0-93f0-4921-aa11-27941910f71b")
-	)
 	(no_connect
 		(at 248.92 96.52)
 		(uuid "15a7a20e-4dc5-4f95-ad79-2752ea6d3a60")
@@ -9881,10 +8471,6 @@
 	(no_connect
 		(at 248.92 91.44)
 		(uuid "36740182-6e5c-4c33-bdeb-62d0836abeec")
-	)
-	(no_connect
-		(at 198.12 48.26)
-		(uuid "515de8b8-0ead-488f-b40e-2c272e3c7f84")
 	)
 	(no_connect
 		(at 248.92 101.6)
@@ -9988,6 +8574,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 43.18) (xy 248.92 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1094b925-0e9d-4a10-a3f5-10a922e29cca")
+	)
+	(wire
+		(pts
 			(xy 238.76 21.59) (xy 240.03 21.59)
 		)
 		(stroke
@@ -10015,6 +8611,16 @@
 			(type default)
 		)
 		(uuid "138d6ce1-eacd-4890-a4d9-ec2d666bb06c")
+	)
+	(wire
+		(pts
+			(xy 48.26 135.89) (xy 55.88 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "139fb7e1-40fe-407f-8954-edf7436384b6")
 	)
 	(wire
 		(pts
@@ -10118,6 +8724,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 31.75) (xy 107.95 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f2e3f96-a599-4de8-8e9a-982803fcfce2")
+	)
+	(wire
+		(pts
 			(xy 231.14 24.13) (xy 231.14 25.4)
 		)
 		(stroke
@@ -10125,6 +8741,16 @@
 			(type default)
 		)
 		(uuid "1fb9c4ef-e867-4280-8822-86e63412393a")
+	)
+	(wire
+		(pts
+			(xy 39.37 135.89) (xy 39.37 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ad395f-f9b9-411c-a817-1ddd1a84a5db")
 	)
 	(wire
 		(pts
@@ -10155,6 +8781,16 @@
 			(type default)
 		)
 		(uuid "23394ed8-1acd-4179-922d-a549a261fb46")
+	)
+	(wire
+		(pts
+			(xy 181.61 49.53) (xy 181.61 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2533c023-3fc3-4bea-b816-1c4aa171ba4d")
 	)
 	(wire
 		(pts
@@ -10198,16 +8834,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 128.27) (xy 41.91 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2832582e-9ed8-4f50-a604-c4e019adbb3e")
-	)
-	(wire
-		(pts
 			(xy 151.13 180.34) (xy 152.4 180.34)
 		)
 		(stroke
@@ -10228,6 +8854,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 135.89) (xy 55.88 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2db0dac6-8c7a-429f-9b5d-5d6ce39bb26a")
+	)
+	(wire
+		(pts
 			(xy 130.81 156.21) (xy 119.38 156.21)
 		)
 		(stroke
@@ -10235,6 +8871,16 @@
 			(type default)
 		)
 		(uuid "2df91594-4f9a-4a4d-b482-28de527f4cc0")
+	)
+	(wire
+		(pts
+			(xy 262.89 45.72) (xy 248.92 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30577304-2bf5-4446-a461-8f484c1b81a1")
 	)
 	(wire
 		(pts
@@ -10448,7 +9094,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 31.75) (xy 107.95 31.75)
+			(xy 96.52 31.75) (xy 101.6 31.75)
 		)
 		(stroke
 			(width 0)
@@ -10465,16 +9111,6 @@
 			(type default)
 		)
 		(uuid "4e016d46-2777-44f4-a86a-eff443eb60ab")
-	)
-	(wire
-		(pts
-			(xy 22.86 123.19) (xy 22.86 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fe4536f-5635-46a9-9e3f-0f1790554b88")
 	)
 	(wire
 		(pts
@@ -10548,7 +9184,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 125.73) (xy 29.21 125.73)
+			(xy 22.86 125.73) (xy 25.4 125.73)
 		)
 		(stroke
 			(width 0)
@@ -10618,7 +9254,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 139.7) (xy 41.91 143.51)
+			(xy 55.88 147.32) (xy 55.88 148.59)
 		)
 		(stroke
 			(width 0)
@@ -10675,6 +9311,16 @@
 			(type default)
 		)
 		(uuid "66bd180d-efef-4316-8fbf-10412d3af1cc")
+	)
+	(wire
+		(pts
+			(xy 48.26 144.78) (xy 48.26 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6762602e-9ee1-485d-b853-469150260988")
 	)
 	(wire
 		(pts
@@ -10778,7 +9424,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 128.27) (xy 58.42 128.27)
+			(xy 66.04 135.89) (xy 68.58 135.89)
 		)
 		(stroke
 			(width 0)
@@ -10858,16 +9504,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 137.16) (xy 58.42 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c3a80cd-b459-4962-ba48-6b6f2a1819f7")
-	)
-	(wire
-		(pts
 			(xy 194.31 104.14) (xy 198.12 104.14)
 		)
 		(stroke
@@ -10905,6 +9541,16 @@
 			(type default)
 		)
 		(uuid "7cbcdd92-43c1-4bd6-804d-17b5e9c436c9")
+	)
+	(wire
+		(pts
+			(xy 181.61 48.26) (xy 198.12 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d3c57fa-c70f-4e9a-a2a3-738ab1af774f")
 	)
 	(wire
 		(pts
@@ -11198,6 +9844,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 35.56) (xy 248.92 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a87f51b4-3f8a-4f2f-be82-842944e27ff1")
+	)
+	(wire
+		(pts
 			(xy 129.54 166.37) (xy 114.3 166.37)
 		)
 		(stroke
@@ -11225,16 +9881,6 @@
 			(type default)
 		)
 		(uuid "afa7dab5-3f14-4bd7-81a1-a77ab089b7fd")
-	)
-	(wire
-		(pts
-			(xy 22.86 113.03) (xy 22.86 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b083637f-1698-4d49-8edd-d5c481290015")
 	)
 	(wire
 		(pts
@@ -11275,16 +9921,6 @@
 			(type default)
 		)
 		(uuid "b34d10ac-4c8c-46d4-80e4-5cb5f9e228af")
-	)
-	(wire
-		(pts
-			(xy 41.91 115.57) (xy 41.91 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3585b2a-f072-4c6f-b3c1-a478ea2dc0c1")
 	)
 	(wire
 		(pts
@@ -11428,16 +10064,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 128.27) (xy 68.58 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bee77196-e9e2-4cc9-b566-677fd266996a")
-	)
-	(wire
-		(pts
 			(xy 152.4 180.34) (xy 152.4 181.61)
 		)
 		(stroke
@@ -11568,6 +10194,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 135.89) (xy 48.26 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3f89e11-5916-452f-baf5-d64eb3d63553")
+	)
+	(wire
+		(pts
 			(xy 194.31 106.68) (xy 198.12 106.68)
 		)
 		(stroke
@@ -11585,16 +10221,6 @@
 			(type default)
 		)
 		(uuid "d8887cea-97d9-49a2-a583-1b556c025d03")
-	)
-	(wire
-		(pts
-			(xy 58.42 128.27) (xy 58.42 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d94f8ee5-4193-4c43-ba51-c6896e74c8af")
 	)
 	(wire
 		(pts
@@ -11678,6 +10304,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 31.75) (xy 101.6 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f22efc-b8dc-4095-903c-737c9e6ea2ed")
+	)
+	(wire
+		(pts
 			(xy 190.5 20.32) (xy 190.5 19.05)
 		)
 		(stroke
@@ -11748,7 +10384,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 128.27) (xy 44.45 128.27)
+			(xy 55.88 135.89) (xy 58.42 135.89)
 		)
 		(stroke
 			(width 0)
@@ -11818,6 +10454,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 144.78) (xy 39.37 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef5c151c-16e9-4601-8901-303aedd96734")
+	)
+	(wire
+		(pts
 			(xy 100.33 185.42) (xy 100.33 190.5)
 		)
 		(stroke
@@ -11855,6 +10501,16 @@
 			(type default)
 		)
 		(uuid "f1740f4c-d643-4966-9d51-0084cfc34bcc")
+	)
+	(wire
+		(pts
+			(xy 181.61 59.69) (xy 181.61 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f224d8b0-1246-4811-83f9-940e0d06c4ee")
 	)
 	(wire
 		(pts
@@ -11958,13 +10614,13 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 125.73) (xy 41.91 128.27)
+			(xy 48.26 135.89) (xy 48.26 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fcd3fc1b-cd8b-4ba4-bf3b-548520e11943")
+		(uuid "fc4f8704-fa25-4d23-9ef0-a1d35ea6d101")
 	)
 	(wire
 		(pts
@@ -11986,28 +10642,18 @@
 		)
 		(uuid "fd46d080-46c1-4353-ba10-a0abab93eb27")
 	)
-	(label "FPGA_MOSI"
-		(at 248.92 40.64 0)
+	(label "RUN"
+		(at 187.96 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "0378844d-af8c-4a34-8bb9-805aac8f07f7")
-	)
-	(label "CONFIG_CONFIGURED"
-		(at 248.92 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0495c26e-79d8-44e5-9bb8-bbf85a89e164")
+		(uuid "042b2c88-b4cc-484b-afca-802710b5b86b")
 	)
 	(label "FPGA_CS_EN"
-		(at 248.92 43.18 0)
+		(at 262.89 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12015,26 +10661,6 @@
 			(justify left bottom)
 		)
 		(uuid "1535ad20-4d92-4de3-aab1-f7936cbdb8ad")
-	)
-	(label "FPGA_SCLK"
-		(at 248.92 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2598e130-a7f4-4b92-81d9-55f50d39270b")
-	)
-	(label "CONFIG_BUSY"
-		(at 248.92 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "28e61734-12e5-4081-be13-95b502141266")
 	)
 	(label "~{FPGA_CS_RPI}"
 		(at 130.81 153.67 0)
@@ -12066,28 +10692,8 @@
 		)
 		(uuid "32643155-d3b6-4d8b-b7d7-cd024a94b36f")
 	)
-	(label "FPGA_MISO"
-		(at 248.92 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3ee276a1-d043-426c-b815-941700dd1b70")
-	)
-	(label "FPGA_MODE"
-		(at 248.92 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "51339671-b460-4962-ab35-882a6147c465")
-	)
 	(label "~{QSPI_SS}"
-		(at 24.13 125.73 0)
+		(at 25.4 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12107,7 +10713,7 @@
 		(uuid "55ae7603-3fd3-4da4-93a8-09a6b3159e57")
 	)
 	(label "~{FPGA_CS_RPI}"
-		(at 248.92 35.56 0)
+		(at 262.89 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12176,36 +10782,6 @@
 		)
 		(uuid "8bff449c-31d2-4a64-a70b-b26bd43363b4")
 	)
-	(label "FPGA_MISO"
-		(at 130.81 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "949b1096-590e-4530-84e8-9047e1edb3b7")
-	)
-	(label "FPGA_CONFIG_SLOT[1]"
-		(at 248.92 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "96fa700e-9cbd-47a3-b170-8e7c5435ad2e")
-	)
-	(label "FPGA_CONFIG_SLOT[0]"
-		(at 248.92 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a4314342-73e7-4f38-aeb4-58fead665d47")
-	)
 	(label "RPI_USB_P"
 		(at 198.12 58.42 180)
 		(effects
@@ -12226,16 +10802,6 @@
 		)
 		(uuid "ad878b1f-0f61-4e8d-a39d-91cae029c144")
 	)
-	(label "FPGA_MOSI"
-		(at 130.81 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b0e5efc9-7bbc-4133-b90e-ef8c324c3d9e")
-	)
 	(label "QSPI_SCLK"
 		(at 57.15 175.26 0)
 		(effects
@@ -12245,16 +10811,6 @@
 			(justify left bottom)
 		)
 		(uuid "b5afefbd-9950-495e-80c6-863726a823f4")
-	)
-	(label "FPGA_CONFIG_SLOT[2]"
-		(at 248.92 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b6fe0497-0390-4c24-8d62-0cef29f9d5c6")
 	)
 	(label "~{QSPI_SS}"
 		(at 57.15 172.72 0)
@@ -12266,16 +10822,6 @@
 		)
 		(uuid "b895de8a-a0af-4d13-9360-0bb0d4cb92c1")
 	)
-	(label "FPGA_SCLK"
-		(at 130.81 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bd76178c-2fd0-431c-ad96-ac8faab2feef")
-	)
 	(label "QSPI_SD1"
 		(at 57.15 180.34 0)
 		(effects
@@ -12286,18 +10832,8 @@
 		)
 		(uuid "c2861359-00b3-4b1c-946a-321996be9878")
 	)
-	(label "FPGA_CONFIG_SLOT[3]"
-		(at 248.92 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d33360df-3ced-450f-883d-e18a2f1a7807")
-	)
-	(label "~{FPGA_RESET}"
-		(at 248.92 45.72 0)
+	(label "FPGA_RESET_RP"
+		(at 262.89 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12316,16 +10852,6 @@
 		)
 		(uuid "da7f206f-63da-4c6a-8294-cfa2eb577e99")
 	)
-	(label "CONFIG_TRIGGER"
-		(at 248.92 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "edf81a1f-5238-4750-9c70-a5972ff3528d")
-	)
 	(label "QSPI_SCLK"
 		(at 198.12 68.58 180)
 		(effects
@@ -12336,8 +10862,8 @@
 		)
 		(uuid "eebede35-5b89-478c-97c4-850d11e6e23c")
 	)
-	(label "~{FPGA_RESET}"
-		(at 54.61 128.27 0)
+	(label "FPGA_RESET_RP"
+		(at 68.58 135.89 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12345,26 +10871,6 @@
 			(justify left bottom)
 		)
 		(uuid "f10e9fd0-e0ef-4767-a6ef-febf5597dedb")
-	)
-	(label "~{FPGA_CS}"
-		(at 162.56 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f1ce4441-684f-49e1-9902-058f39c6ac19")
-	)
-	(label "FPGA_CLK"
-		(at 248.92 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f898d102-c25e-4f30-b810-f83e032892ce")
 	)
 	(label "RPI_USB_N"
 		(at 198.12 55.88 180)
@@ -12397,6 +10903,54 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_MOSI"
+		(shape input)
+		(at 248.92 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0378844d-af8c-4a34-8bb9-805aac8f07f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CONFIG_CONFIGURED"
+		(shape input)
+		(at 248.92 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0495c26e-79d8-44e5-9bb8-bbf85a89e164")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12472,6 +11026,78 @@
 			)
 		)
 	)
+	(global_label "FPGA_SCLK"
+		(shape input)
+		(at 248.92 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2598e130-a7f4-4b92-81d9-55f50d39270b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CONFIG_BUSY"
+		(shape input)
+		(at 248.92 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "28e61734-12e5-4081-be13-95b502141266")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_MISO"
+		(shape input)
+		(at 248.92 33.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ee276a1-d043-426c-b815-941700dd1b70")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO5"
 		(shape input)
 		(at 248.92 83.82 0)
@@ -12485,6 +11111,30 @@
 		(uuid "4d180df9-d05d-4597-8a3b-16497924be34")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 257.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_MODE"
+		(shape input)
+		(at 248.92 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51339671-b460-4962-ab35-882a6147c465")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12640,6 +11290,54 @@
 			)
 		)
 	)
+	(global_label "FPGA_MISO"
+		(shape input)
+		(at 130.81 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "949b1096-590e-4530-84e8-9047e1edb3b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_CONFIG_SLOT[1]"
+		(shape input)
+		(at 248.92 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96fa700e-9cbd-47a3-b170-8e7c5435ad2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "FPGA_CONFIG_SLOT[0]"
 		(shape input)
 		(at 144.78 109.22 180)
@@ -12661,6 +11359,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_CONFIG_SLOT[0]"
+		(shape input)
+		(at 248.92 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4314342-73e7-4f38-aeb4-58fead665d47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12688,6 +11410,30 @@
 			)
 		)
 	)
+	(global_label "~{FPGA_RESET}"
+		(shape input)
+		(at 39.37 135.89 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aaac0d58-3a07-48c9-bd15-78c496d80224")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 39.37 121.4749 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "FPGA_CLK"
 		(shape input)
 		(at 144.78 85.09 180)
@@ -12709,6 +11455,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_MOSI"
+		(shape input)
+		(at 130.81 158.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0e5efc9-7bbc-4133-b90e-ef8c324c3d9e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12736,6 +11506,30 @@
 			)
 		)
 	)
+	(global_label "FPGA_CONFIG_SLOT[2]"
+		(shape input)
+		(at 248.92 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6fe0497-0390-4c24-8d62-0cef29f9d5c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "GPIO3"
 		(shape input)
 		(at 248.92 78.74 0)
@@ -12749,6 +11543,30 @@
 		(uuid "bb95ac4f-da5c-412a-804d-456ba82196f0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 257.59 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_SCLK"
+		(shape input)
+		(at 130.81 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd76178c-2fd0-431c-ad96-ac8faab2feef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12805,6 +11623,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_CONFIG_SLOT[3]"
+		(shape input)
+		(at 248.92 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d33360df-3ced-450f-883d-e18a2f1a7807")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12917,6 +11759,78 @@
 		(uuid "e30e9a3b-78a0-48bb-aea3-ccc76504284a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 257.59 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CONFIG_TRIGGER"
+		(shape input)
+		(at 248.92 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "edf81a1f-5238-4750-9c70-a5972ff3528d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "~{FPGA_CS}"
+		(shape input)
+		(at 162.56 153.67 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1ce4441-684f-49e1-9902-058f39c6ac19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "FPGA_CLK"
+		(shape input)
+		(at 248.92 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f898d102-c25e-4f30-b810-f83e032892ce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13097,6 +12011,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 107.95 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 107.95 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b66530b3-bef7-4a83-beea-72e8038be2b2")
 		)
@@ -13107,6 +12043,109 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 181.61 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "052e0148-b7a6-4a72-9aea-e6c18ab9fbb1")
+		(property "Reference" "SW3"
+			(at 177.546 52.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 184.15 50.546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
+			(at 176.53 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 181.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 181.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EVQ-P2H02B"
+			(at 181.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2bd9db0d-69b6-4fc0-b831-7c4a30f4377a")
+		)
+		(pin "2"
+			(uuid "35d9b4a5-bad8-441a-ac15-fafc8bfc7af9")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -13256,6 +12295,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07510RL"
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a64cb114-983d-486a-9e19-b79222d54f8b")
 		)
@@ -13338,6 +12399,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 59.69 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 59.69 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8806a81e-df59-431a-b6c5-4d1589483007")
 		)
@@ -13409,6 +12492,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 190.5 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 190.5 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 190.5 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13576,6 +12681,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 243.84 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KO8NNNC"
+			(at 243.84 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "11ee2acb-fdd5-4aad-984f-c5d70cbbcd3b")
 		)
@@ -13671,7 +12798,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 41.91 134.62 90)
+		(at 55.88 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13682,7 +12809,7 @@
 		(fields_autoplaced yes)
 		(uuid "10804c5d-ede9-48ef-b8e4-9cd967291aba")
 		(property "Reference" "SW2"
-			(at 43.18 133.3499 90)
+			(at 57.15 140.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13693,7 +12820,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 43.18 135.8899 90)
+			(at 57.15 143.5099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13704,7 +12831,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2_MiddlePushTravel_H2.5mm"
-			(at 36.83 134.62 0)
+			(at 50.8 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13715,7 +12842,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 134.62 0)
+			(at 50.8 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13726,7 +12853,29 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 41.91 134.62 0)
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EVQ-P2H02B"
+			(at 55.88 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13852,7 +13001,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4u7"
 			(at 250.19 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13886,6 +13035,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 246.38 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 246.38 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 246.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -13995,7 +13166,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14210,6 +13381,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Panasonic"
+			(at 151.13 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ-6BWFR100V"
+			(at 151.13 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9df8901-6a5d-48bf-bd41-f720006d46a3")
 		)
@@ -14386,7 +13579,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14522,6 +13715,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 67.31 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300211121"
+			(at 67.31 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "888d1d48-eef0-4f9c-9d11-205f3178e793")
 		)
@@ -14538,7 +13753,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Custom_Library:AP7361C-33Y5-13")
+		(lib_id "Custom_Library:AP7361C-Y5-13")
 		(at 179.07 138.43 0)
 		(unit 1)
 		(body_style 1)
@@ -14581,7 +13796,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "AP7361C-33Y5-13"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7361C.pdf"
 			(at 179.07 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -14594,6 +13809,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 179.07 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 179.07 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AP7361C-Y5-13"
 			(at 179.07 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -14694,6 +13931,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 129.54 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 129.54 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "06f811ca-6b4b-4171-81ee-2ec659467d6f")
 		)
@@ -14766,6 +14025,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 147.32 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 147.32 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 147.32 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -14855,6 +14136,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 181.61 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN150"
+			(at 181.61 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bc8da727-bd80-4a8d-ad3b-b5b8e4ef2971")
 		)
@@ -14926,6 +14229,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 228.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 228.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-075K1L"
 			(at 228.6 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -15429,6 +14754,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Raspberry Pi"
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RP2350A"
+			(at 223.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "33"
 			(uuid "02f9872b-95d3-4be2-af52-36a98e9e3859")
 		)
@@ -15769,6 +15116,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 135.89 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 135.89 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1124cfc-ecf6-441c-9f4f-f59d427d4237")
 		)
@@ -15838,6 +15207,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 85.09 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 85.09 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 85.09 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -16008,6 +15399,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 104.14 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KO8NNNC"
+			(at 104.14 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "008b32f0-230f-451b-8f76-790f9981c742")
 		)
@@ -16079,6 +15492,28 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 127 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 127 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
 			(at 127 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -16482,6 +15917,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 193.04 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 193.04 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e4ffc991-bb74-4351-891d-62ad1304f142")
 		)
@@ -16551,6 +16008,28 @@
 			)
 		)
 		(property "Description" "Schottky barrier diode, SOT-323"
+			(at 38.1 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 38.1 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BAT54W,115"
 			(at 38.1 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -16724,6 +16203,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 96.52 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 96.52 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e0e95542-2d63-4de4-b6a9-69507ad1fa85")
 		)
@@ -16806,6 +16307,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 121.92 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 121.92 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68029397-faeb-4759-bdd6-040aa5a39acd")
 		)
@@ -16823,7 +16346,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 41.91 121.92 0)
+		(at 39.37 140.97 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16834,29 +16357,29 @@
 		(fields_autoplaced yes)
 		(uuid "6a26b52a-43d3-45b6-b305-214290437f59")
 		(property "Reference" "R4"
-			(at 44.45 120.6499 0)
+			(at 41.91 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "10K"
-			(at 44.45 123.1899 0)
+			(at 41.91 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 40.132 121.92 90)
+			(at 41.148 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16867,7 +16390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 121.92 0)
+			(at 39.37 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16878,7 +16401,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 41.91 121.92 0)
+			(at 39.37 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 39.37 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 39.37 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16926,7 +16471,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "yellow"
+		(property "Value" "green"
 			(at 35.56 89.2174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16971,6 +16516,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 31.75 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 31.75 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C191KGKT"
 			(at 31.75 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17062,6 +16629,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dbd8eb48-f1c2-4424-8b64-77656c80b6a9")
 		)
@@ -17131,6 +16720,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 22.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 22.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
 			(at 22.86 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -17288,6 +16899,28 @@
 			)
 		)
 		(property "Description" "800mA Low-Dropout Linear Regulator, 3.3V fixed output, TO-220/TO-252/TO-263/SOT-223"
+			(at 38.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 38.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLV1117LV33DCYR"
 			(at 38.1 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -17461,6 +17094,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 107.95 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1G66DBVR"
+			(at 107.95 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1c4e9a22-d99c-4e8c-99fe-7ef725f85fe4")
 		)
@@ -17542,6 +17197,28 @@
 			)
 		)
 		(property "Description" "Single Bilateral Analog Switch, SOT-23-5/SC-70-5"
+			(at 149.86 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 149.86 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1G66DBVR"
 			(at 149.86 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -17642,6 +17319,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 189.23 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300311121"
+			(at 189.23 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "385af733-bdb0-4e6d-ae22-57a728ef24d9")
 		)
@@ -17655,84 +17354,6 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 41.91 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7a354993-9b1f-4bcf-a852-7af54cfb2311")
-		(property "Reference" "#PWR011"
-			(at 41.91 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 41.91 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 41.91 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4f7cff7b-aeda-48a6-96dd-941234e4a2bb")
-		)
-		(instances
-			(project "SummerSchool_25"
-				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
-					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -18155,6 +17776,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 181.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN150"
+			(at 181.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "df1a865a-1d7b-4fe2-8e61-0b31884efad3")
 		)
@@ -18542,6 +18185,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 22.86 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 22.86 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2f7b7caa-a06b-47a2-a097-2e57d51272eb")
 		)
@@ -18657,6 +18322,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Bourns"
+			(at 228.6 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TC33X-2-203G"
+			(at 228.6 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "9e7e8c77-2258-45a3-a2d6-cca9c3e9f9fe")
 		)
@@ -18739,6 +18426,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 228.6 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-078K2L"
+			(at 228.6 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7ad32c80-7e45-4fd0-9a1f-10ffa2e03896")
 		)
@@ -18810,6 +18519,28 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 119.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 119.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
 			(at 119.38 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -19211,6 +18942,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 100.33 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 100.33 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f1215a93-d1d4-496f-9afc-4550beccb21e")
 		)
@@ -19370,6 +19123,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 31.75 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071K2L"
+			(at 31.75 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e91e7846-776f-41de-8bdc-54664957f19d")
 		)
@@ -19442,6 +19217,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 185.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 185.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B105KA8NNNC"
 			(at 185.42 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -19611,6 +19408,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 133.35 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KO8NNNC"
+			(at 133.35 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "25c78f6b-ed7f-4774-9365-fbe04950b19b")
 		)
@@ -19705,7 +19524,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 143.51 0)
+		(at 55.88 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19713,10 +19532,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a2b4bc6d-c773-4ee9-abd6-46321c58e799")
 		(property "Reference" "#PWR012"
-			(at 41.91 149.86 0)
+			(at 55.88 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19727,7 +19545,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 41.91 148.59 0)
+			(at 59.944 150.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19737,7 +19555,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 143.51 0)
+			(at 55.88 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19748,7 +19566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 143.51 0)
+			(at 55.88 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19759,7 +19577,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 143.51 0)
+			(at 55.88 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19914,6 +19732,28 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
 			(at 124.46 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -20157,6 +19997,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 207.01 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 207.01 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "760cb1de-5d08-485a-9a58-701a698fd434")
 		)
@@ -20229,6 +20091,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 81.28 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 81.28 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 81.28 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -20332,7 +20216,6 @@
 		)
 	)
 	(symbol
-		(lib_name "SummerSchool_Breakout_1")
 		(lib_id "summerschool_25_breakout:SummerSchool_Breakout")
 		(at 157.48 106.68 0)
 		(unit 2)
@@ -20406,7 +20289,7 @@
 		(pin "VDDIO"
 			(uuid "9bd2bfaf-d818-4bf0-b9a8-08ee85ab7c72")
 		)
-		(pin "GND"
+		(pin "VSS"
 			(uuid "6ffb9b3c-7429-4c54-952c-d395e16e8c9d")
 		)
 		(pin "51"
@@ -20674,6 +20557,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 118.11 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 118.11 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "226e037e-dc66-4057-b2bd-64c95aa0e7f3")
 		)
@@ -20857,6 +20762,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Abracon"
+			(at 186.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ABM8-272-T3"
+			(at 186.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "b68d79ad-cac6-452c-be01-e46de71b493b")
 		)
@@ -20880,7 +20807,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 58.42 133.35 0)
+		(at 48.26 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20888,10 +20815,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c2e0ebba-385b-432b-b784-31af9ceef694")
 		(property "Reference" "C4"
-			(at 62.23 132.0799 0)
+			(at 49.784 138.938 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20902,7 +20828,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 62.23 134.6199 0)
+			(at 49.53 143.764 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20913,7 +20839,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 59.3852 137.16 0)
+			(at 49.2252 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20924,7 +20850,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 133.35 0)
+			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20935,7 +20861,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 58.42 133.35 0)
+			(at 48.26 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 48.26 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21026,6 +20974,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Panasonic"
+			(at 140.97 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ-6BWFR100V"
+			(at 140.97 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f412c32f-2b6a-48cf-bd8c-f9e539e358cc")
 		)
@@ -21106,6 +21076,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 134.62 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300211121"
+			(at 134.62 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e6b2559-e424-4a3a-9ce9-04406a1ba351")
 		)
@@ -21116,6 +21108,84 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 181.61 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6e1be98-ae4d-4be7-8609-d87a87629862")
+		(property "Reference" "#PWR092"
+			(at 181.61 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 181.61 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 181.61 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "112cb438-f5e9-4511-82d1-031549b8a8a3")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -21175,6 +21245,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 157.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 157.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300211121"
 			(at 157.48 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -21355,84 +21447,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 58.42 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "caf0b86d-60da-43ba-8b3b-3a2ce353a367")
-		(property "Reference" "#PWR017"
-			(at 58.42 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c726b64-4800-4c29-8a9b-63be9fa19f74")
-		)
-		(instances
-			(project "SummerSchool_25"
-				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 107.95 170.18 0)
 		(unit 1)
@@ -21575,6 +21589,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 44.45 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 44.45 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bdf75e0e-f3d9-4ff4-8c4f-ca5156931544")
 		)
@@ -21646,6 +21682,28 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 116.84 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 116.84 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
 			(at 116.84 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -21728,6 +21786,28 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 22.86 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 22.86 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EVQ-P2H02B"
 			(at 22.86 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -22067,6 +22147,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 34.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd767845-d1bc-461c-923d-f455bdbcfaaa")
+		(property "Reference" "#FLG08"
+			(at 101.6 36.195 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 101.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ae056a5-2198-4f8a-9bed-a281eb3260bf")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "#FLG08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Memory_Flash:W25Q32JVSS")
 		(at 91.44 161.29 0)
 		(mirror y)
@@ -22123,6 +22280,28 @@
 			)
 		)
 		(property "Description" "32Mbit / 4MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8 (208 mil)"
+			(at 91.44 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Winbond"
+			(at 91.44 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "W25Q32JVSSIQ"
 			(at 91.44 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -22233,6 +22412,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Abracon"
+			(at 232.41 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AOTA-B201610S3R3-101-T"
+			(at 232.41 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75620489-4935-4377-9083-40f46a001e88")
 		)
@@ -22321,88 +22522,6 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 22.86 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e4f767a7-9005-4e25-aed2-9967de36014c")
-		(property "Reference" "R1"
-			(at 25.4 118.1099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 25.4 120.6499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 21.082 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 22.86 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2756bee1-7d3c-4ea7-9a16-68fa52822168")
-		)
-		(pin "1"
-			(uuid "d2f538c3-f138-4a10-a575-96b6e07d5254")
-		)
-		(instances
-			(project "SummerSchool_25"
-				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
-					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -22553,6 +22672,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 271.78 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300211121"
+			(at 271.78 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "08fc37a0-4adf-46b6-aa8a-32d4dc6dee94")
 		)
@@ -22625,6 +22766,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 48.26 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 48.26 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MP8NUNE"
 			(at 48.26 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -22722,6 +22885,160 @@
 			(project "SummerSchool_25"
 				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
 					(reference "#PWRCORE01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "efc57af0-9ff0-44db-975e-1592ff446afb")
+		(property "Reference" "#PWR091"
+			(at 48.26 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 51.816 150.368 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 48.26 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff82dc3e-dd13-4259-9415-1f92f8c230ed")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "#PWR091")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "efe4bee3-15f4-4f21-ab4f-5a853e25fcca")
+		(property "Reference" "#PWR011"
+			(at 39.37 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 42.926 150.368 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1f1a38b-6f80-4b3b-94b7-d6b2e8d41a83")
+		)
+		(instances
+			(project "SummerSchool_25"
+				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -22872,6 +23189,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Winbond"
+			(at 29.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "W25Q32JVSSIQ"
+			(at 29.21 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "ba2dce00-6d84-40cb-9935-c407a7d90ee8")
 		)
@@ -22906,85 +23245,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 22.86 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f7be3273-a7c1-4b24-980a-7cc7f10209e6")
-		(property "Reference" "#PWR02"
-			(at 22.86 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 26.67 110.998 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 22.86 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 22.86 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5f687818-4db8-439f-a970-82ac299990b2")
-		)
-		(instances
-			(project "SummerSchool_25"
-				(path "/f8c5f2b0-7905-48b6-a0ed-c7bf989b618f"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 48.26 128.27 90)
+		(at 62.23 135.89 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22994,7 +23256,7 @@
 		(dnp no)
 		(uuid "f96c1847-e154-4a65-8d58-a30caa8ee07c")
 		(property "Reference" "R7"
-			(at 48.26 126.238 90)
+			(at 62.23 133.858 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23004,7 +23266,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 48.006 130.556 90)
+			(at 61.976 138.176 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23014,7 +23276,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 48.26 130.048 90)
+			(at 62.23 137.668 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23025,7 +23287,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 128.27 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23036,7 +23298,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 48.26 128.27 0)
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 62.23 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23119,6 +23403,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 24.13 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 24.13 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KO8NQNC"
 			(at 24.13 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -23244,7 +23550,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "yellow"
+		(property "Value" "green"
 			(at 52.07 89.2174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23289,6 +23595,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 48.26 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 48.26 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C191KGKT"
 			(at 48.26 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23607,7 +23935,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "mezzanine_connector.kicad_sch"
 			(at 82.55 92.0246 0)
 			(show_name no)
 			(do_not_autoplace no)

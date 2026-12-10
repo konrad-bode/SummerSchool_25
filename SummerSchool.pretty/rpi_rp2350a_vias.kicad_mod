@@ -1719,7 +1719,7 @@
 		(uuid "13bc5551-df32-4929-91f5-b41c59d09a0f")
 	)
 	(embedded_fonts no)
-	(model "kicad-embed://rpi_rp2350a.step"
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
