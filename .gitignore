@@ -13,3 +13,4 @@ fp-info-cache
 
 # Optional: Gerber-Dateien / Exporte (falls du sie nicht tracken willst)
 gerber/
+exports/

@@ -12125,7 +12125,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2H02B"
+		(property "MPN" "EVQ-P2602M "
 			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14765,7 +14765,7 @@
 				)
 			)
 		)
-		(property "MPN" "RP2350A"
+		(property "MPN" "SC1509-A4"
 			(at 223.52 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -21807,7 +21807,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2H02B"
+		(property "MPN" "EVQ-P2602M "
 			(at 22.86 132.08 0)
 			(hide yes)
 			(show_name no)
