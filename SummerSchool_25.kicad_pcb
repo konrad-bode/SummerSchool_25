@@ -1445,7 +1445,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q32JVSSIQ"
+		(property "MPN" "W25Q32RVSSJQ"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3262,7 +3262,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MP8NUNE"
+		(property "MPN" "CL10A226MP8NRNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7766,7 +7766,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2H02B"
+		(property "MPN" "EVQ-P2602M"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20284,7 +20284,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q32JVSSIQ"
+		(property "MPN" "W25Q32RVSSJQ"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24394,7 +24394,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2H02B"
+		(property "MPN" "EVQ-P2602M"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25162,7 +25162,7 @@
 				)
 			)
 		)
-		(property "MPN" "RP2350A"
+		(property "MPN" "SC1509-A4"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30034,7 +30034,7 @@
 				)
 			)
 		)
-		(property "MPN" "208658-1001"
+		(property "MPN" "208658-1051"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32584,7 +32584,7 @@
 				)
 			)
 		)
-		(property "MPN" "EVQ-P2H02B"
+		(property "MPN" "EVQ-P2602M"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
